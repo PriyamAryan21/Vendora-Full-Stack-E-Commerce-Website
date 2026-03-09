@@ -1,0 +1,22 @@
+.app-header{
+    border-bottom: 1px solid #5c6c75;
+}
+
+.app-icon>img{
+        height: 3.5rem;
+}
+.search-form{
+    margin-left: 35px;
+}
+.search-icon{
+    margin-left: -35px!important;
+    z-index: 10;
+}
+
+.router-link-active{
+    color: #0aad0a!important;
+}
+
+.category-btn{
+    background-color: #0aad0a!important;
+}
