@@ -1,12 +1,20 @@
 import { NgModule } from '@angular/core';
 import { CommonModule } from '@angular/common';
+import { RatingComponent } from './components/rating/rating.component';
+import { MatIconModule } from '@angular/material/icon';
 
 
 
 @NgModule({
-  declarations: [],
+  declarations: [
+    RatingComponent
+  ],
   imports: [
-    CommonModule
+    CommonModule,
+    MatIconModule
+  ],
+  exports:[
+    RatingComponent
   ]
 })
 export class SharedModule { }

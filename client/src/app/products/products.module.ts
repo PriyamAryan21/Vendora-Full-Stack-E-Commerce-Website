@@ -9,14 +9,18 @@ import { MatIconModule } from '@angular/material/icon';
 import { FiltersComponent } from './filters/filters.component';
 import { MatCheckboxModule} from '@angular/material/checkbox'
 import { MatButtonToggleModule } from '@angular/material/button-toggle'
-import { MatSliderModule } from '@angular/material/slider'
-import { FormsModule } from '@angular/forms';
+import { MatSliderModule } from '@angular/material/slider';
+import { SharedModule } from '../shared/shared.module';
+import { SortHeaderComponent } from './sort-header/sort-header.component';
+import { MatSelectModule } from '@angular/material/select'
+ 
 
 @NgModule({
   declarations: [
     ProductsComponent,
     PaginationComponent,
-    FiltersComponent
+    FiltersComponent,
+    SortHeaderComponent
   ],
   imports: [
     CommonModule,
@@ -26,7 +30,8 @@ import { FormsModule } from '@angular/forms';
     MatCheckboxModule,
     MatButtonToggleModule,
     MatSliderModule,
-    FormsModule
+    SharedModule,
+    MatSelectModule
   ]
 })
 export class ProductsModule { }

@@ -1,0 +1,15 @@
+.products-found{
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.view-toggle-group{
+    margin-right: 20px;
+    background-color: #f1f1f1;
+    border-radius: 5x;
+}
+
+.mat-button-toggle{
+    border-radius: 5px;
+    font-size: 14px;
+}
