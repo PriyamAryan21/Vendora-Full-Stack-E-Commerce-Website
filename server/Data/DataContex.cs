@@ -41,9 +41,20 @@ namespace server.Data
                 .HasForeignKey<Brand>(b => b.ImageId)
                 .OnDelete(DeleteBehavior.SetNull);
 
-            modelBuilder.Entity<Product>()
-                .Property(p=>p.Price)
-                .HasPrecision(18,2);
+            modelBuilder.Entity<Product>(entity =>
+            {
+                entity.Property(p => p.OriginalPrice)
+                .HasPrecision(18, 2);
+
+                entity.Property(p => p.DiscountPercentage)
+                .HasColumnType("decimal(5, 2)")
+                .IsRequired(false);
+
+                entity.Property(p => p.DiscountAmount)
+                .HasColumnType("decimal(18, 2)")
+                .IsRequired(false);
+            });
+                
             base.OnModelCreating(modelBuilder);
         }
 
@@ -53,5 +64,7 @@ namespace server.Data
         public DbSet<Category> categories { get; set; }
         public DbSet<ProductReview> productsReviews { get; set; }
         public DbSet<Image> images { get; set; }
+        public DbSet<WishList> WishLists { get; set; }
+        public DbSet<WishListItem> WishListItems { get; set; }
     }
 }

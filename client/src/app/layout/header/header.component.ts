@@ -11,14 +11,6 @@ import { selectCategories } from '../../redux/catalog/catalog.selector';
   styleUrl: './header.component.css'
 })
 export class HeaderComponent {
-  categories:string[]=[
-    'TV & Video',
-    'Audio & Home Theatre',
-    'Mobile',
-    'Computers',
-    'Camera & Photo',
-    'Wearable Technology'
-  ]
 
   categories$:Observable<CategoryResDto[]>;
   constructor(private store:Store<AppState>){

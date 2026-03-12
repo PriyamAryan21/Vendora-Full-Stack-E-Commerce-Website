@@ -5,14 +5,14 @@
   <div class="filter-section">
     <h3>Categories</h3>
     <div class="select-check-container">
-        <mat-checkbox (change)="toggleCategory(cat.id)" *ngFor="let cat of categories">{{cat.name}}</mat-checkbox>       
+        <mat-checkbox (change)="toggleCategory(cat.id)" *ngFor="let cat of categories$|async">{{cat.name}}</mat-checkbox>       
     </div>
   </div>
 
   <div class="filter-section">
     <h3>Brands</h3>
     <div class="select-check-container">
-        <mat-checkbox (change)="toggleBrand(brand.id)" *ngFor="let brand of brands">{{brand.name}}</mat-checkbox>       
+        <mat-checkbox (change)="toggleBrand(brand.id)" *ngFor="let brand of brands$|async">{{brand.name}}</mat-checkbox>       
     </div>
   </div>
   <div class="filter-section">
@@ -26,12 +26,12 @@
   <div class="filter-section">
     <h3>Price</h3>
     <div class="filter-slider-container">
-        <mat-slider class="filter-slider" [min]="minPrice" [max]="maxPrice">
-            <input [value]="selectedMinPrice" matSliderStartThumb (dragEnd)="minPriceChange($event)" />
-            <input [value]="selectedMaxPrice" matSliderEndThumb (dragEnd)="maxPriceChange($event)" />
+        <mat-slider *ngIf="minPrice && maxPrice" class="filter-slider" [min]="minPrice" [max]="maxPrice">
+            <input matSliderStartThumb (dragEnd)="minPriceChange($event)" />
+            <input matSliderEndThumb (dragEnd)="maxPriceChange($event)" />
         </mat-slider>
     </div>
-    <p><small>Price: {{selectedMinPrice | currency:'INR'}} - {{selectedMaxPrice | currency: 'INR'}}</small></p>
+    <p><small>Price: {{selectedMinPrice||minPrice | currency:'INR'}} - {{selectedMaxPrice||maxPrice | currency: 'INR'}}</small></p>
   </div>
 
   <div class="filter-section">

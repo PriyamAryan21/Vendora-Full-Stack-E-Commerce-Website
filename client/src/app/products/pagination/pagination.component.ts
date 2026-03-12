@@ -6,9 +6,9 @@ import { Component, EventEmitter, Input, Output } from '@angular/core';
   styleUrl: './pagination.component.css'
 })
 export class PaginationComponent {
-  @Input() pageItems = 240;
-  @Input() currentPage = 0;
-  @Input() pageSize = 20;
+  @Input() pageItems!:number;
+  @Input() currentPage!:number;
+  @Input() pageSize!:number;
 
   @Output() pageChange = new EventEmitter<number>();
 
@@ -18,8 +18,12 @@ export class PaginationComponent {
 
   getPaginationArray():number[]{
     var pages=[];
-
-    if(this.currentPage<=3){
+    if(this.totalPages<5){
+      for(let i = 0;i< this.totalPages;i++){
+        pages.push(i);
+      }
+    }
+    else if(this.currentPage<=3){
       pages.push(0,1,2,3,-1,this.totalPages-1)
     }else if(this.currentPage>=this.totalPages-3){
       pages.push(0,-1,this.totalPages-4, this.totalPages-3, this.totalPages-2, this.totalPages-1);

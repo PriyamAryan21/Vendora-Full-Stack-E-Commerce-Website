@@ -3,6 +3,82 @@
   "WorkspaceRootPath": "F:\\Projects\\E-Commerce Website\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{2441FC08-F389-4FB5-B8C9-43538EACC0FC}|server\\server.csproj|f:\\projects\\e-commerce website\\server\\entities\\wishlist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2441FC08-F389-4FB5-B8C9-43538EACC0FC}|server\\server.csproj|solutionrelative:server\\entities\\wishlist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2441FC08-F389-4FB5-B8C9-43538EACC0FC}|server\\server.csproj|f:\\projects\\e-commerce website\\server\\repository\\wishlistrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2441FC08-F389-4FB5-B8C9-43538EACC0FC}|server\\server.csproj|solutionrelative:server\\repository\\wishlistrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2441FC08-F389-4FB5-B8C9-43538EACC0FC}|server\\server.csproj|f:\\projects\\e-commerce website\\server\\repository\\genericrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2441FC08-F389-4FB5-B8C9-43538EACC0FC}|server\\server.csproj|solutionrelative:server\\repository\\genericrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2441FC08-F389-4FB5-B8C9-43538EACC0FC}|server\\server.csproj|f:\\projects\\e-commerce website\\server\\services\\wishlistservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2441FC08-F389-4FB5-B8C9-43538EACC0FC}|server\\server.csproj|solutionrelative:server\\services\\wishlistservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2441FC08-F389-4FB5-B8C9-43538EACC0FC}|server\\server.csproj|f:\\projects\\e-commerce website\\server\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2441FC08-F389-4FB5-B8C9-43538EACC0FC}|server\\server.csproj|solutionrelative:server\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|F:\\Projects\\E-Commerce Website\\server\\Migrations\\20260311184617_wishlist-services-added.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:server\\Migrations\\20260311184617_wishlist-services-added.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2441FC08-F389-4FB5-B8C9-43538EACC0FC}|server\\server.csproj|f:\\projects\\e-commerce website\\server\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2441FC08-F389-4FB5-B8C9-43538EACC0FC}|server\\server.csproj|solutionrelative:server\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2441FC08-F389-4FB5-B8C9-43538EACC0FC}|server\\server.csproj|f:\\projects\\e-commerce website\\server\\controllers\\wishlistcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2441FC08-F389-4FB5-B8C9-43538EACC0FC}|server\\server.csproj|solutionrelative:server\\controllers\\wishlistcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2441FC08-F389-4FB5-B8C9-43538EACC0FC}|server\\server.csproj|f:\\projects\\e-commerce website\\server\\mapper\\mappingprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2441FC08-F389-4FB5-B8C9-43538EACC0FC}|server\\server.csproj|solutionrelative:server\\mapper\\mappingprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2441FC08-F389-4FB5-B8C9-43538EACC0FC}|server\\server.csproj|f:\\projects\\e-commerce website\\server\\interface\\repository\\iwishlistrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2441FC08-F389-4FB5-B8C9-43538EACC0FC}|server\\server.csproj|solutionrelative:server\\interface\\repository\\iwishlistrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2441FC08-F389-4FB5-B8C9-43538EACC0FC}|server\\server.csproj|f:\\projects\\e-commerce website\\server\\interface\\services\\iwishlistservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2441FC08-F389-4FB5-B8C9-43538EACC0FC}|server\\server.csproj|solutionrelative:server\\interface\\services\\iwishlistservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2441FC08-F389-4FB5-B8C9-43538EACC0FC}|server\\server.csproj|f:\\projects\\e-commerce website\\server\\dto\\wishlistitemdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2441FC08-F389-4FB5-B8C9-43538EACC0FC}|server\\server.csproj|solutionrelative:server\\dto\\wishlistitemdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2441FC08-F389-4FB5-B8C9-43538EACC0FC}|server\\server.csproj|f:\\projects\\e-commerce website\\server\\repository\\wishlistitemrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2441FC08-F389-4FB5-B8C9-43538EACC0FC}|server\\server.csproj|solutionrelative:server\\repository\\wishlistitemrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2441FC08-F389-4FB5-B8C9-43538EACC0FC}|server\\server.csproj|f:\\projects\\e-commerce website\\server\\interface\\repository\\iwishlistitemrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2441FC08-F389-4FB5-B8C9-43538EACC0FC}|server\\server.csproj|solutionrelative:server\\interface\\repository\\iwishlistitemrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2441FC08-F389-4FB5-B8C9-43538EACC0FC}|server\\server.csproj|f:\\projects\\e-commerce website\\server\\interface\\repository\\iuserrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2441FC08-F389-4FB5-B8C9-43538EACC0FC}|server\\server.csproj|solutionrelative:server\\interface\\repository\\iuserrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2441FC08-F389-4FB5-B8C9-43538EACC0FC}|server\\server.csproj|f:\\projects\\e-commerce website\\server\\data\\datacontex.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2441FC08-F389-4FB5-B8C9-43538EACC0FC}|server\\server.csproj|solutionrelative:server\\data\\datacontex.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2441FC08-F389-4FB5-B8C9-43538EACC0FC}|server\\server.csproj|f:\\projects\\e-commerce website\\server\\entities\\wishlistitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2441FC08-F389-4FB5-B8C9-43538EACC0FC}|server\\server.csproj|solutionrelative:server\\entities\\wishlistitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2441FC08-F389-4FB5-B8C9-43538EACC0FC}|server\\server.csproj|f:\\projects\\e-commerce website\\server\\services\\catalogservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2441FC08-F389-4FB5-B8C9-43538EACC0FC}|server\\server.csproj|solutionrelative:server\\services\\catalogservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2441FC08-F389-4FB5-B8C9-43538EACC0FC}|server\\server.csproj|f:\\projects\\e-commerce website\\server\\repository\\productrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2441FC08-F389-4FB5-B8C9-43538EACC0FC}|server\\server.csproj|solutionrelative:server\\repository\\productrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{2441FC08-F389-4FB5-B8C9-43538EACC0FC}|server\\server.csproj|f:\\projects\\e-commerce website\\server\\controllers\\catalogcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{2441FC08-F389-4FB5-B8C9-43538EACC0FC}|server\\server.csproj|solutionrelative:server\\controllers\\catalogcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
@@ -11,28 +87,36 @@
       "RelativeMoniker": "D:0:0:{2441FC08-F389-4FB5-B8C9-43538EACC0FC}|server\\server.csproj|solutionrelative:server\\interface\\services\\icatalogservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{2441FC08-F389-4FB5-B8C9-43538EACC0FC}|server\\server.csproj|f:\\projects\\e-commerce website\\server\\services\\catalogservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{2441FC08-F389-4FB5-B8C9-43538EACC0FC}|server\\server.csproj|solutionrelative:server\\services\\catalogservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{2441FC08-F389-4FB5-B8C9-43538EACC0FC}|server\\server.csproj|f:\\projects\\e-commerce website\\server\\dto\\catalogdtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2441FC08-F389-4FB5-B8C9-43538EACC0FC}|server\\server.csproj|solutionrelative:server\\dto\\catalogdtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2441FC08-F389-4FB5-B8C9-43538EACC0FC}|server\\server.csproj|f:\\projects\\e-commerce website\\server\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2441FC08-F389-4FB5-B8C9-43538EACC0FC}|server\\server.csproj|solutionrelative:server\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2441FC08-F389-4FB5-B8C9-43538EACC0FC}|server\\server.csproj|f:\\projects\\e-commerce website\\server\\repository\\userrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2441FC08-F389-4FB5-B8C9-43538EACC0FC}|server\\server.csproj|solutionrelative:server\\repository\\userrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2441FC08-F389-4FB5-B8C9-43538EACC0FC}|server\\server.csproj|f:\\projects\\e-commerce website\\server\\entities\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2441FC08-F389-4FB5-B8C9-43538EACC0FC}|server\\server.csproj|solutionrelative:server\\entities\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2441FC08-F389-4FB5-B8C9-43538EACC0FC}|server\\server.csproj|f:\\projects\\e-commerce website\\server\\entities\\productreview.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2441FC08-F389-4FB5-B8C9-43538EACC0FC}|server\\server.csproj|solutionrelative:server\\entities\\productreview.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{2441FC08-F389-4FB5-B8C9-43538EACC0FC}|server\\server.csproj|f:\\projects\\e-commerce website\\server\\interface\\repository\\iproductrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{2441FC08-F389-4FB5-B8C9-43538EACC0FC}|server\\server.csproj|solutionrelative:server\\interface\\repository\\iproductrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{2441FC08-F389-4FB5-B8C9-43538EACC0FC}|server\\server.csproj|f:\\projects\\e-commerce website\\server\\repository\\productrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{2441FC08-F389-4FB5-B8C9-43538EACC0FC}|server\\server.csproj|solutionrelative:server\\repository\\productrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{2441FC08-F389-4FB5-B8C9-43538EACC0FC}|server\\server.csproj|f:\\projects\\e-commerce website\\server\\dto\\imagedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2441FC08-F389-4FB5-B8C9-43538EACC0FC}|server\\server.csproj|solutionrelative:server\\dto\\imagedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{2441FC08-F389-4FB5-B8C9-43538EACC0FC}|server\\server.csproj|f:\\projects\\e-commerce website\\server\\dto\\pagination.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{2441FC08-F389-4FB5-B8C9-43538EACC0FC}|server\\server.csproj|solutionrelative:server\\dto\\pagination.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{2441FC08-F389-4FB5-B8C9-43538EACC0FC}|server\\server.csproj|f:\\projects\\e-commerce website\\server\\dto\\catalogdtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{2441FC08-F389-4FB5-B8C9-43538EACC0FC}|server\\server.csproj|solutionrelative:server\\dto\\catalogdtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{2441FC08-F389-4FB5-B8C9-43538EACC0FC}|server\\server.csproj|f:\\projects\\e-commerce website\\server\\entities\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{2441FC08-F389-4FB5-B8C9-43538EACC0FC}|server\\server.csproj|solutionrelative:server\\entities\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{2441FC08-F389-4FB5-B8C9-43538EACC0FC}|server\\server.csproj|f:\\projects\\e-commerce website\\server\\repository\\categoryrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -45,10 +129,6 @@
     {
       "AbsoluteMoniker": "D:0:0:{2441FC08-F389-4FB5-B8C9-43538EACC0FC}|server\\server.csproj|f:\\projects\\e-commerce website\\server\\entities\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{2441FC08-F389-4FB5-B8C9-43538EACC0FC}|server\\server.csproj|solutionrelative:server\\entities\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{2441FC08-F389-4FB5-B8C9-43538EACC0FC}|server\\server.csproj|f:\\projects\\e-commerce website\\server\\entities\\productreview.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{2441FC08-F389-4FB5-B8C9-43538EACC0FC}|server\\server.csproj|solutionrelative:server\\entities\\productreview.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{2441FC08-F389-4FB5-B8C9-43538EACC0FC}|server\\server.csproj|f:\\projects\\e-commerce website\\server\\entities\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -75,18 +155,6 @@
       "RelativeMoniker": "D:0:0:{2441FC08-F389-4FB5-B8C9-43538EACC0FC}|server\\server.csproj|solutionrelative:server\\interface\\services\\iimageservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{2441FC08-F389-4FB5-B8C9-43538EACC0FC}|server\\server.csproj|f:\\projects\\e-commerce website\\server\\mapper\\mappingprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{2441FC08-F389-4FB5-B8C9-43538EACC0FC}|server\\server.csproj|solutionrelative:server\\mapper\\mappingprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{2441FC08-F389-4FB5-B8C9-43538EACC0FC}|server\\server.csproj|f:\\projects\\e-commerce website\\server\\data\\datacontex.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{2441FC08-F389-4FB5-B8C9-43538EACC0FC}|server\\server.csproj|solutionrelative:server\\data\\datacontex.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{2441FC08-F389-4FB5-B8C9-43538EACC0FC}|server\\server.csproj|f:\\projects\\e-commerce website\\server\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{2441FC08-F389-4FB5-B8C9-43538EACC0FC}|server\\server.csproj|solutionrelative:server\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{2441FC08-F389-4FB5-B8C9-43538EACC0FC}|server\\server.csproj|f:\\projects\\e-commerce website\\server\\interface\\repository\\ibrandrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{2441FC08-F389-4FB5-B8C9-43538EACC0FC}|server\\server.csproj|solutionrelative:server\\interface\\repository\\ibrandrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
@@ -107,14 +175,6 @@
       "RelativeMoniker": "D:0:0:{2441FC08-F389-4FB5-B8C9-43538EACC0FC}|server\\server.csproj|solutionrelative:server\\helper\\jwthelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{2441FC08-F389-4FB5-B8C9-43538EACC0FC}|server\\server.csproj|f:\\projects\\e-commerce website\\server\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{2441FC08-F389-4FB5-B8C9-43538EACC0FC}|server\\server.csproj|solutionrelative:server\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{2441FC08-F389-4FB5-B8C9-43538EACC0FC}|server\\server.csproj|f:\\projects\\e-commerce website\\server\\repository\\userrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{2441FC08-F389-4FB5-B8C9-43538EACC0FC}|server\\server.csproj|solutionrelative:server\\repository\\userrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{2441FC08-F389-4FB5-B8C9-43538EACC0FC}|server\\server.csproj|f:\\projects\\e-commerce website\\server\\helper\\ijwthelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{2441FC08-F389-4FB5-B8C9-43538EACC0FC}|server\\server.csproj|solutionrelative:server\\helper\\ijwthelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
@@ -127,18 +187,6 @@
       "RelativeMoniker": "D:0:0:{2441FC08-F389-4FB5-B8C9-43538EACC0FC}|server\\server.csproj|solutionrelative:server\\dto\\loginuserdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{2441FC08-F389-4FB5-B8C9-43538EACC0FC}|server\\server.csproj|f:\\projects\\e-commerce website\\server\\interface\\repository\\iuserrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{2441FC08-F389-4FB5-B8C9-43538EACC0FC}|server\\server.csproj|solutionrelative:server\\interface\\repository\\iuserrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{2441FC08-F389-4FB5-B8C9-43538EACC0FC}|server\\server.csproj|f:\\projects\\e-commerce website\\server\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{2441FC08-F389-4FB5-B8C9-43538EACC0FC}|server\\server.csproj|solutionrelative:server\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{2441FC08-F389-4FB5-B8C9-43538EACC0FC}|server\\server.csproj|f:\\projects\\e-commerce website\\server\\dto\\imagedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{2441FC08-F389-4FB5-B8C9-43538EACC0FC}|server\\server.csproj|solutionrelative:server\\dto\\imagedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{2441FC08-F389-4FB5-B8C9-43538EACC0FC}|server\\server.csproj|f:\\projects\\e-commerce website\\server\\utils\\userroles.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{2441FC08-F389-4FB5-B8C9-43538EACC0FC}|server\\server.csproj|solutionrelative:server\\utils\\userroles.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
@@ -149,10 +197,6 @@
     {
       "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|F:\\Projects\\E-Commerce Website\\server\\Migrations\\20260305140509_image-entity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:server\\Migrations\\20260305140509_image-entity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{2441FC08-F389-4FB5-B8C9-43538EACC0FC}|server\\server.csproj|f:\\projects\\e-commerce website\\server\\repository\\genericrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{2441FC08-F389-4FB5-B8C9-43538EACC0FC}|server\\server.csproj|solutionrelative:server\\repository\\genericrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{2441FC08-F389-4FB5-B8C9-43538EACC0FC}|server\\server.csproj|f:\\projects\\e-commerce website\\server\\interface\\repository\\igenericrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -197,6 +241,10 @@
     {
       "AbsoluteMoniker": "D:0:0:{2441FC08-F389-4FB5-B8C9-43538EACC0FC}|server\\server.csproj|f:\\projects\\e-commerce website\\server\\migrations\\20260306090004_image-mapping.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{2441FC08-F389-4FB5-B8C9-43538EACC0FC}|server\\server.csproj|solutionrelative:server\\migrations\\20260306090004_image-mapping.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2441FC08-F389-4FB5-B8C9-43538EACC0FC}|server\\server.csproj|f:\\projects\\e-commerce website\\server\\migrations\\20260310080708_added-discount-and-modified-schema.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2441FC08-F389-4FB5-B8C9-43538EACC0FC}|server\\server.csproj|solutionrelative:server\\migrations\\20260310080708_added-discount-and-modified-schema.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -206,7 +254,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 1,
+          "SelectedChildIndex": 4,
           "Children": [
             {
               "$type": "Bookmark",
@@ -214,128 +262,280 @@
             },
             {
               "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "WishListService.cs",
+              "DocumentMoniker": "F:\\Projects\\E-Commerce Website\\server\\Services\\WishListService.cs",
+              "RelativeDocumentMoniker": "server\\Services\\WishListService.cs",
+              "ToolTip": "F:\\Projects\\E-Commerce Website\\server\\Services\\WishListService.cs",
+              "RelativeToolTip": "server\\Services\\WishListService.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAQwDAAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T18:13:04.055Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "GenericRepository.cs",
+              "DocumentMoniker": "F:\\Projects\\E-Commerce Website\\server\\Repository\\GenericRepository.cs",
+              "RelativeDocumentMoniker": "server\\Repository\\GenericRepository.cs",
+              "ToolTip": "F:\\Projects\\E-Commerce Website\\server\\Repository\\GenericRepository.cs",
+              "RelativeToolTip": "server\\Repository\\GenericRepository.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAzwBEAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-04T04:19:56.622Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "WishListRepository.cs",
+              "DocumentMoniker": "F:\\Projects\\E-Commerce Website\\server\\Repository\\WishListRepository.cs",
+              "RelativeDocumentMoniker": "server\\Repository\\WishListRepository.cs",
+              "ToolTip": "F:\\Projects\\E-Commerce Website\\server\\Repository\\WishListRepository.cs",
+              "RelativeToolTip": "server\\Repository\\WishListRepository.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAiwBoAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T17:56:20.89Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
               "DocumentIndex": 0,
+              "Title": "WishList.cs",
+              "DocumentMoniker": "F:\\Projects\\E-Commerce Website\\server\\Entities\\WishList.cs",
+              "RelativeDocumentMoniker": "server\\Entities\\WishList.cs",
+              "ToolTip": "F:\\Projects\\E-Commerce Website\\server\\Entities\\WishList.cs",
+              "RelativeToolTip": "server\\Entities\\WishList.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T17:42:39.761Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "MappingProfile.cs",
+              "DocumentMoniker": "F:\\Projects\\E-Commerce Website\\server\\Mapper\\MappingProfile.cs",
+              "RelativeDocumentMoniker": "server\\Mapper\\MappingProfile.cs",
+              "ToolTip": "F:\\Projects\\E-Commerce Website\\server\\Mapper\\MappingProfile.cs",
+              "RelativeToolTip": "server\\Mapper\\MappingProfile.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAAwA4AAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-05T14:39:16.476Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "WishListController.cs",
+              "DocumentMoniker": "F:\\Projects\\E-Commerce Website\\server\\Controllers\\WishListController.cs",
+              "RelativeDocumentMoniker": "server\\Controllers\\WishListController.cs",
+              "ToolTip": "F:\\Projects\\E-Commerce Website\\server\\Controllers\\WishListController.cs",
+              "RelativeToolTip": "server\\Controllers\\WishListController.cs",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAYwCsAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T18:27:48.416Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "F:\\Projects\\E-Commerce Website\\server\\Program.cs",
+              "RelativeDocumentMoniker": "server\\Program.cs",
+              "ToolTip": "F:\\Projects\\E-Commerce Website\\server\\Program.cs",
+              "RelativeToolTip": "server\\Program.cs",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAAADgAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-04T04:00:28.258Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "IWishListRepository.cs",
+              "DocumentMoniker": "F:\\Projects\\E-Commerce Website\\server\\Interface\\Repository\\IWishListRepository.cs",
+              "RelativeDocumentMoniker": "server\\Interface\\Repository\\IWishListRepository.cs",
+              "ToolTip": "F:\\Projects\\E-Commerce Website\\server\\Interface\\Repository\\IWishListRepository.cs",
+              "RelativeToolTip": "server\\Interface\\Repository\\IWishListRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T17:51:21.856Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "20260311184617_wishlist-services-added.cs",
+              "DocumentMoniker": "F:\\Projects\\E-Commerce Website\\server\\Migrations\\20260311184617_wishlist-services-added.cs",
+              "RelativeDocumentMoniker": "server\\Migrations\\20260311184617_wishlist-services-added.cs",
+              "ToolTip": "F:\\Projects\\E-Commerce Website\\server\\Migrations\\20260311184617_wishlist-services-added.cs",
+              "RelativeToolTip": "server\\Migrations\\20260311184617_wishlist-services-added.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T18:46:17.973Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "WishListItemDto.cs",
+              "DocumentMoniker": "F:\\Projects\\E-Commerce Website\\server\\Dto\\WishListItemDto.cs",
+              "RelativeDocumentMoniker": "server\\Dto\\WishListItemDto.cs",
+              "ToolTip": "F:\\Projects\\E-Commerce Website\\server\\Dto\\WishListItemDto.cs",
+              "RelativeToolTip": "server\\Dto\\WishListItemDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T18:09:43.928Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "IWishListService.cs",
+              "DocumentMoniker": "F:\\Projects\\E-Commerce Website\\server\\Interface\\Services\\IWishListService.cs",
+              "RelativeDocumentMoniker": "server\\Interface\\Services\\IWishListService.cs",
+              "ToolTip": "F:\\Projects\\E-Commerce Website\\server\\Interface\\Services\\IWishListService.cs",
+              "RelativeToolTip": "server\\Interface\\Services\\IWishListService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T18:06:46.262Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "UserController.cs",
+              "DocumentMoniker": "F:\\Projects\\E-Commerce Website\\server\\Controllers\\UserController.cs",
+              "RelativeDocumentMoniker": "server\\Controllers\\UserController.cs",
+              "ToolTip": "F:\\Projects\\E-Commerce Website\\server\\Controllers\\UserController.cs",
+              "RelativeToolTip": "server\\Controllers\\UserController.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABMAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-05T11:39:46.455Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "WishListItemRepository.cs",
+              "DocumentMoniker": "F:\\Projects\\E-Commerce Website\\server\\Repository\\WishListItemRepository.cs",
+              "RelativeDocumentMoniker": "server\\Repository\\WishListItemRepository.cs",
+              "ToolTip": "F:\\Projects\\E-Commerce Website\\server\\Repository\\WishListItemRepository.cs",
+              "RelativeToolTip": "server\\Repository\\WishListItemRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAABKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T17:56:35.252Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "IWishListItemRepository.cs",
+              "DocumentMoniker": "F:\\Projects\\E-Commerce Website\\server\\Interface\\Repository\\IWishListItemRepository.cs",
+              "RelativeDocumentMoniker": "server\\Interface\\Repository\\IWishListItemRepository.cs",
+              "ToolTip": "F:\\Projects\\E-Commerce Website\\server\\Interface\\Repository\\IWishListItemRepository.cs",
+              "RelativeToolTip": "server\\Interface\\Repository\\IWishListItemRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAABNAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T17:50:12.081Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "IUserRepository.cs",
+              "DocumentMoniker": "F:\\Projects\\E-Commerce Website\\server\\Interface\\Repository\\IUserRepository.cs",
+              "RelativeDocumentMoniker": "server\\Interface\\Repository\\IUserRepository.cs",
+              "ToolTip": "F:\\Projects\\E-Commerce Website\\server\\Interface\\Repository\\IUserRepository.cs",
+              "RelativeToolTip": "server\\Interface\\Repository\\IUserRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-05T15:37:09.626Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "WishListItem.cs",
+              "DocumentMoniker": "F:\\Projects\\E-Commerce Website\\server\\Entities\\WishListItem.cs",
+              "RelativeDocumentMoniker": "server\\Entities\\WishListItem.cs",
+              "ToolTip": "F:\\Projects\\E-Commerce Website\\server\\Entities\\WishListItem.cs",
+              "RelativeToolTip": "server\\Entities\\WishListItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T17:43:53.637Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "DataContex.cs",
+              "DocumentMoniker": "F:\\Projects\\E-Commerce Website\\server\\Data\\DataContex.cs",
+              "RelativeDocumentMoniker": "server\\Data\\DataContex.cs",
+              "ToolTip": "F:\\Projects\\E-Commerce Website\\server\\Data\\DataContex.cs",
+              "RelativeToolTip": "server\\Data\\DataContex.cs",
+              "ViewState": "AgIAADcAAAAAAAAAAAAUwEMAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-04T03:36:53.457Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "ProductRepository.cs",
+              "DocumentMoniker": "F:\\Projects\\E-Commerce Website\\server\\Repository\\ProductRepository.cs",
+              "RelativeDocumentMoniker": "server\\Repository\\ProductRepository.cs",
+              "ToolTip": "F:\\Projects\\E-Commerce Website\\server\\Repository\\ProductRepository.cs",
+              "RelativeToolTip": "server\\Repository\\ProductRepository.cs",
+              "ViewState": "AgIAADoAAAAAAAAAAAAmwEsAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-04T04:28:47.395Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "CatalogService.cs",
+              "DocumentMoniker": "F:\\Projects\\E-Commerce Website\\server\\Services\\CatalogService.cs",
+              "RelativeDocumentMoniker": "server\\Services\\CatalogService.cs",
+              "ToolTip": "F:\\Projects\\E-Commerce Website\\server\\Services\\CatalogService.cs",
+              "RelativeToolTip": "server\\Services\\CatalogService.cs",
+              "ViewState": "AgIAAFQAAAAAAAAAAAA9wDsAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-06T09:08:15.084Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
               "Title": "CatalogController.cs",
               "DocumentMoniker": "F:\\Projects\\E-Commerce Website\\server\\Controllers\\CatalogController.cs",
               "RelativeDocumentMoniker": "server\\Controllers\\CatalogController.cs",
               "ToolTip": "F:\\Projects\\E-Commerce Website\\server\\Controllers\\CatalogController.cs",
               "RelativeToolTip": "server\\Controllers\\CatalogController.cs",
-              "ViewState": "AgIAAAwAAAAAAAAAAAAAABEAAAAfAAAAAAAAAA==",
+              "ViewState": "AgIAACEAAAAAAAAAAAAYwC4AAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-03-04T04:31:40.625Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "ICatalogService.cs",
-              "DocumentMoniker": "F:\\Projects\\E-Commerce Website\\server\\Interface\\Services\\ICatalogService.cs",
-              "RelativeDocumentMoniker": "server\\Interface\\Services\\ICatalogService.cs",
-              "ToolTip": "F:\\Projects\\E-Commerce Website\\server\\Interface\\Services\\ICatalogService.cs",
-              "RelativeToolTip": "server\\Interface\\Services\\ICatalogService.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAgAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-06T09:07:47.251Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "CatalogService.cs",
-              "DocumentMoniker": "F:\\Projects\\E-Commerce Website\\server\\Services\\CatalogService.cs",
-              "RelativeDocumentMoniker": "server\\Services\\CatalogService.cs",
-              "ToolTip": "F:\\Projects\\E-Commerce Website\\server\\Services\\CatalogService.cs",
-              "RelativeToolTip": "server\\Services\\CatalogService.cs",
-              "ViewState": "AgIAAFcAAAAAAAAAAAAowGYAAAAtAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-06T09:08:15.084Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "IProductRepository.cs",
-              "DocumentMoniker": "F:\\Projects\\E-Commerce Website\\server\\Interface\\Repository\\IProductRepository.cs",
-              "RelativeDocumentMoniker": "server\\Interface\\Repository\\IProductRepository.cs",
-              "ToolTip": "F:\\Projects\\E-Commerce Website\\server\\Interface\\Repository\\IProductRepository.cs",
-              "RelativeToolTip": "server\\Interface\\Repository\\IProductRepository.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAgAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-04T04:28:31.884Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "ProductRepository.cs",
-              "DocumentMoniker": "F:\\Projects\\E-Commerce Website\\server\\Repository\\ProductRepository.cs",
-              "RelativeDocumentMoniker": "server\\Repository\\ProductRepository.cs",
-              "ToolTip": "F:\\Projects\\E-Commerce Website\\server\\Repository\\ProductRepository.cs",
-              "RelativeToolTip": "server\\Repository\\ProductRepository.cs",
-              "ViewState": "AgIAADQAAAAAAAAAAAAYwFwAAAAOAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-04T04:28:47.395Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "Pagination.cs",
-              "DocumentMoniker": "F:\\Projects\\E-Commerce Website\\server\\Dto\\Pagination.cs",
-              "RelativeDocumentMoniker": "server\\Dto\\Pagination.cs",
-              "ToolTip": "F:\\Projects\\E-Commerce Website\\server\\Dto\\Pagination.cs",
-              "RelativeToolTip": "server\\Dto\\Pagination.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAdAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-06T13:18:55.1Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 21,
               "Title": "CatalogDTOs.cs",
               "DocumentMoniker": "F:\\Projects\\E-Commerce Website\\server\\Dto\\CatalogDTOs.cs",
               "RelativeDocumentMoniker": "server\\Dto\\CatalogDTOs.cs",
               "ToolTip": "F:\\Projects\\E-Commerce Website\\server\\Dto\\CatalogDTOs.cs",
               "RelativeToolTip": "server\\Dto\\CatalogDTOs.cs",
-              "ViewState": "AgIAACMAAAAAAAAAAAAgwCYAAAAVAAAAAAAAAA==",
+              "ViewState": "AgIAABEAAAAAAAAAAAAMwCMAAAAvAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-06T09:11:55.145Z"
+              "WhenOpened": "2026-03-06T09:11:55.145Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
-              "Title": "Product.cs",
-              "DocumentMoniker": "F:\\Projects\\E-Commerce Website\\server\\Entities\\Product.cs",
-              "RelativeDocumentMoniker": "server\\Entities\\Product.cs",
-              "ToolTip": "F:\\Projects\\E-Commerce Website\\server\\Entities\\Product.cs",
-              "RelativeToolTip": "server\\Entities\\Product.cs",
-              "ViewState": "AgIAAAQAAAAAAAAAAAAzwBgAAAAVAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-06T08:49:47.207Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 8,
-              "Title": "CategoryRepository.cs",
-              "DocumentMoniker": "F:\\Projects\\E-Commerce Website\\server\\Repository\\CategoryRepository.cs",
-              "RelativeDocumentMoniker": "server\\Repository\\CategoryRepository.cs",
-              "ToolTip": "F:\\Projects\\E-Commerce Website\\server\\Repository\\CategoryRepository.cs",
-              "RelativeToolTip": "server\\Repository\\CategoryRepository.cs",
-              "ViewState": "AgIAAAMAAAAAAAAAAAAQwA8AAAAUAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-06T09:02:37.866Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 45,
-              "Title": "20260306111005_bug-fixed.cs",
-              "DocumentMoniker": "F:\\Projects\\E-Commerce Website\\server\\Migrations\\20260306111005_bug-fixed.cs",
-              "RelativeDocumentMoniker": "server\\Migrations\\20260306111005_bug-fixed.cs",
-              "ToolTip": "F:\\Projects\\E-Commerce Website\\server\\Migrations\\20260306111005_bug-fixed.cs",
-              "RelativeToolTip": "server\\Migrations\\20260306111005_bug-fixed.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAhAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-06T11:10:05.941Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 11,
+              "DocumentIndex": 25,
               "Title": "ProductReview.cs",
               "DocumentMoniker": "F:\\Projects\\E-Commerce Website\\server\\Entities\\ProductReview.cs",
               "RelativeDocumentMoniker": "server\\Entities\\ProductReview.cs",
@@ -347,247 +547,19 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 10,
-              "Title": "User.cs",
-              "DocumentMoniker": "F:\\Projects\\E-Commerce Website\\server\\Entities\\User.cs",
-              "RelativeDocumentMoniker": "server\\Entities\\User.cs",
-              "ToolTip": "F:\\Projects\\E-Commerce Website\\server\\Entities\\User.cs",
-              "RelativeToolTip": "server\\Entities\\User.cs",
-              "ViewState": "AgIAAAcAAAAAAAAAAIA9wBEAAAA4AAAAAAAAAA==",
+              "DocumentIndex": 24,
+              "Title": "Product.cs",
+              "DocumentMoniker": "F:\\Projects\\E-Commerce Website\\server\\Entities\\Product.cs",
+              "RelativeDocumentMoniker": "server\\Entities\\Product.cs",
+              "ToolTip": "F:\\Projects\\E-Commerce Website\\server\\Entities\\Product.cs",
+              "RelativeToolTip": "server\\Entities\\Product.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB4AAAANAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-05T14:38:26.153Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 9,
-              "Title": "AutitBaseEntity.cs",
-              "DocumentMoniker": "F:\\Projects\\E-Commerce Website\\server\\Entities\\AutitBaseEntity.cs",
-              "RelativeDocumentMoniker": "server\\Entities\\AutitBaseEntity.cs",
-              "ToolTip": "F:\\Projects\\E-Commerce Website\\server\\Entities\\AutitBaseEntity.cs",
-              "RelativeToolTip": "server\\Entities\\AutitBaseEntity.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAWAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-04T03:56:32.022Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 12,
-              "Title": "Category.cs",
-              "DocumentMoniker": "F:\\Projects\\E-Commerce Website\\server\\Entities\\Category.cs",
-              "RelativeDocumentMoniker": "server\\Entities\\Category.cs",
-              "ToolTip": "F:\\Projects\\E-Commerce Website\\server\\Entities\\Category.cs",
-              "RelativeToolTip": "server\\Entities\\Category.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAVAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-06T08:48:53.242Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 46,
-              "Title": "20260306110657_modified-schema.cs",
-              "DocumentMoniker": "F:\\Projects\\E-Commerce Website\\server\\Migrations\\20260306110657_modified-schema.cs",
-              "RelativeDocumentMoniker": "server\\Migrations\\20260306110657_modified-schema.cs",
-              "ToolTip": "F:\\Projects\\E-Commerce Website\\server\\Migrations\\20260306110657_modified-schema.cs",
-              "RelativeToolTip": "server\\Migrations\\20260306110657_modified-schema.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-06T11:06:57.219Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 13,
-              "Title": "Brand.cs",
-              "DocumentMoniker": "F:\\Projects\\E-Commerce Website\\server\\Entities\\Brand.cs",
-              "RelativeDocumentMoniker": "server\\Entities\\Brand.cs",
-              "ToolTip": "F:\\Projects\\E-Commerce Website\\server\\Entities\\Brand.cs",
-              "RelativeToolTip": "server\\Entities\\Brand.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAoAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-06T08:56:58.288Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 14,
-              "Title": "Image.cs",
-              "DocumentMoniker": "F:\\Projects\\E-Commerce Website\\server\\Entities\\Image.cs",
-              "RelativeDocumentMoniker": "server\\Entities\\Image.cs",
-              "ToolTip": "F:\\Projects\\E-Commerce Website\\server\\Entities\\Image.cs",
-              "RelativeToolTip": "server\\Entities\\Image.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAnAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-05T13:13:51.771Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 47,
-              "Title": "20260306105740_modified-image-nullable.cs",
-              "DocumentMoniker": "F:\\Projects\\E-Commerce Website\\server\\Migrations\\20260306105740_modified-image-nullable.cs",
-              "RelativeDocumentMoniker": "server\\Migrations\\20260306105740_modified-image-nullable.cs",
-              "ToolTip": "F:\\Projects\\E-Commerce Website\\server\\Migrations\\20260306105740_modified-image-nullable.cs",
-              "RelativeToolTip": "server\\Migrations\\20260306105740_modified-image-nullable.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-06T10:57:40.746Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 18,
-              "Title": "MappingProfile.cs",
-              "DocumentMoniker": "F:\\Projects\\E-Commerce Website\\server\\Mapper\\MappingProfile.cs",
-              "RelativeDocumentMoniker": "server\\Mapper\\MappingProfile.cs",
-              "ToolTip": "F:\\Projects\\E-Commerce Website\\server\\Mapper\\MappingProfile.cs",
-              "RelativeToolTip": "server\\Mapper\\MappingProfile.cs",
-              "ViewState": "AgIAAAUAAAAAAAAAAAAAwBEAAAA4AAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-05T14:39:16.476Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 19,
-              "Title": "DataContex.cs",
-              "DocumentMoniker": "F:\\Projects\\E-Commerce Website\\server\\Data\\DataContex.cs",
-              "RelativeDocumentMoniker": "server\\Data\\DataContex.cs",
-              "ToolTip": "F:\\Projects\\E-Commerce Website\\server\\Data\\DataContex.cs",
-              "RelativeToolTip": "server\\Data\\DataContex.cs",
-              "ViewState": "AgIAAB0AAAAAAAAAAAAqwCkAAAAwAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-04T03:36:53.457Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 17,
-              "Title": "IImageService.cs",
-              "DocumentMoniker": "F:\\Projects\\E-Commerce Website\\server\\Interface\\Services\\IImageService.cs",
-              "RelativeDocumentMoniker": "server\\Interface\\Services\\IImageService.cs",
-              "ToolTip": "F:\\Projects\\E-Commerce Website\\server\\Interface\\Services\\IImageService.cs",
-              "RelativeToolTip": "server\\Interface\\Services\\IImageService.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAcAAAANAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-05T13:22:49.327Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 16,
-              "Title": "ImageService.cs",
-              "DocumentMoniker": "F:\\Projects\\E-Commerce Website\\server\\Services\\ImageService.cs",
-              "RelativeDocumentMoniker": "server\\Services\\ImageService.cs",
-              "ToolTip": "F:\\Projects\\E-Commerce Website\\server\\Services\\ImageService.cs",
-              "RelativeToolTip": "server\\Services\\ImageService.cs",
-              "ViewState": "AgIAACAAAAAAAAAAAAAgwCEAAAAoAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-05T13:24:27.783Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 15,
-              "Title": "BrandRepository.cs",
-              "DocumentMoniker": "F:\\Projects\\E-Commerce Website\\server\\Repository\\BrandRepository.cs",
-              "RelativeDocumentMoniker": "server\\Repository\\BrandRepository.cs",
-              "ToolTip": "F:\\Projects\\E-Commerce Website\\server\\Repository\\BrandRepository.cs",
-              "RelativeToolTip": "server\\Repository\\BrandRepository.cs",
-              "ViewState": "AgIAAAEAAAAAAAAAAAAqwBEAAAAMAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-06T09:02:53.06Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 20,
-              "Title": "Program.cs",
-              "DocumentMoniker": "F:\\Projects\\E-Commerce Website\\server\\Program.cs",
-              "RelativeDocumentMoniker": "server\\Program.cs",
-              "ToolTip": "F:\\Projects\\E-Commerce Website\\server\\Program.cs",
-              "RelativeToolTip": "server\\Program.cs",
-              "ViewState": "AgIAADQAAAAAAAAAAAAkwEAAAABIAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-04T04:00:28.258Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 21,
-              "Title": "IBrandRepository.cs",
-              "DocumentMoniker": "F:\\Projects\\E-Commerce Website\\server\\Interface\\Repository\\IBrandRepository.cs",
-              "RelativeDocumentMoniker": "server\\Interface\\Repository\\IBrandRepository.cs",
-              "ToolTip": "F:\\Projects\\E-Commerce Website\\server\\Interface\\Repository\\IBrandRepository.cs",
-              "RelativeToolTip": "server\\Interface\\Repository\\IBrandRepository.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAA4AAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-06T09:00:52.403Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 22,
-              "Title": "ICategoryRepository.cs",
-              "DocumentMoniker": "F:\\Projects\\E-Commerce Website\\server\\Interface\\Repository\\ICategoryRepository.cs",
-              "RelativeDocumentMoniker": "server\\Interface\\Repository\\ICategoryRepository.cs",
-              "ToolTip": "F:\\Projects\\E-Commerce Website\\server\\Interface\\Repository\\ICategoryRepository.cs",
-              "RelativeToolTip": "server\\Interface\\Repository\\ICategoryRepository.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAA7AAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-06T09:01:19.338Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 48,
-              "Title": "20260306090004_image-mapping.cs",
-              "DocumentMoniker": "F:\\Projects\\E-Commerce Website\\server\\Migrations\\20260306090004_image-mapping.cs",
-              "RelativeDocumentMoniker": "server\\Migrations\\20260306090004_image-mapping.cs",
-              "ToolTip": "F:\\Projects\\E-Commerce Website\\server\\Migrations\\20260306090004_image-mapping.cs",
-              "RelativeToolTip": "server\\Migrations\\20260306090004_image-mapping.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-06T09:00:04.497Z"
+              "WhenOpened": "2026-03-06T08:49:47.207Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 23,
-              "Title": "ImageController.cs",
-              "DocumentMoniker": "F:\\Projects\\E-Commerce Website\\server\\Controllers\\ImageController.cs",
-              "RelativeDocumentMoniker": "server\\Controllers\\ImageController.cs",
-              "ToolTip": "F:\\Projects\\E-Commerce Website\\server\\Controllers\\ImageController.cs",
-              "RelativeToolTip": "server\\Controllers\\ImageController.cs",
-              "ViewState": "AgIAABgAAAAAAAAAAAAYwBwAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-05T13:58:54.965Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 24,
-              "Title": "UserDto.cs",
-              "DocumentMoniker": "F:\\Projects\\E-Commerce Website\\server\\Dto\\UserDto.cs",
-              "RelativeDocumentMoniker": "server\\Dto\\UserDto.cs",
-              "ToolTip": "F:\\Projects\\E-Commerce Website\\server\\Dto\\UserDto.cs",
-              "RelativeToolTip": "server\\Dto\\UserDto.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-05T17:29:58.033Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 26,
-              "Title": "AuthController.cs",
-              "DocumentMoniker": "F:\\Projects\\E-Commerce Website\\server\\Controllers\\AuthController.cs",
-              "RelativeDocumentMoniker": "server\\Controllers\\AuthController.cs",
-              "ToolTip": "F:\\Projects\\E-Commerce Website\\server\\Controllers\\AuthController.cs",
-              "RelativeToolTip": "server\\Controllers\\AuthController.cs",
-              "ViewState": "AgIAALAAAAAAAAAAAAAqwMQAAAA5AAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-05T14:46:46.903Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 41,
-              "Title": "20260305165045_added-refreshTokens.cs",
-              "DocumentMoniker": "F:\\Projects\\E-Commerce Website\\server\\Migrations\\20260305165045_added-refreshTokens.cs",
-              "RelativeDocumentMoniker": "server\\Migrations\\20260305165045_added-refreshTokens.cs",
-              "ToolTip": "F:\\Projects\\E-Commerce Website\\server\\Migrations\\20260305165045_added-refreshTokens.cs",
-              "RelativeToolTip": "server\\Migrations\\20260305165045_added-refreshTokens.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-05T16:50:45.253Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 27,
               "Title": "UserRepository.cs",
               "DocumentMoniker": "F:\\Projects\\E-Commerce Website\\server\\Repository\\UserRepository.cs",
               "RelativeDocumentMoniker": "server\\Repository\\UserRepository.cs",
@@ -599,79 +571,57 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 28,
-              "Title": "IJwtHelper.cs",
-              "DocumentMoniker": "F:\\Projects\\E-Commerce Website\\server\\Helper\\IJwtHelper.cs",
-              "RelativeDocumentMoniker": "server\\Helper\\IJwtHelper.cs",
-              "ToolTip": "F:\\Projects\\E-Commerce Website\\server\\Helper\\IJwtHelper.cs",
-              "RelativeToolTip": "server\\Helper\\IJwtHelper.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAhAAAAAAAAAA==",
+              "DocumentIndex": 22,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "F:\\Projects\\E-Commerce Website\\server\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "server\\Controllers\\AuthController.cs",
+              "ToolTip": "F:\\Projects\\E-Commerce Website\\server\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "server\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAALAAAAAAAAAAAAAqwMQAAAA5AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-05T15:20:11.555Z"
+              "WhenOpened": "2026-03-05T14:46:46.903Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 25,
-              "Title": "JwtHelper.cs",
-              "DocumentMoniker": "F:\\Projects\\E-Commerce Website\\server\\Helper\\JwtHelper.cs",
-              "RelativeDocumentMoniker": "server\\Helper\\JwtHelper.cs",
-              "ToolTip": "F:\\Projects\\E-Commerce Website\\server\\Helper\\JwtHelper.cs",
-              "RelativeToolTip": "server\\Helper\\JwtHelper.cs",
-              "ViewState": "AgIAAC8AAAAAAAAAAAAgwD4AAABtAAAAAAAAAA==",
+              "DocumentIndex": 20,
+              "Title": "ICatalogService.cs",
+              "DocumentMoniker": "F:\\Projects\\E-Commerce Website\\server\\Interface\\Services\\ICatalogService.cs",
+              "RelativeDocumentMoniker": "server\\Interface\\Services\\ICatalogService.cs",
+              "ToolTip": "F:\\Projects\\E-Commerce Website\\server\\Interface\\Services\\ICatalogService.cs",
+              "RelativeToolTip": "server\\Interface\\Services\\ICatalogService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAA7AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-05T14:50:20.206Z"
+              "WhenOpened": "2026-03-06T09:07:47.251Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 29,
-              "Title": "RefreshTokenDto.cs",
-              "DocumentMoniker": "F:\\Projects\\E-Commerce Website\\server\\Dto\\RefreshTokenDto.cs",
-              "RelativeDocumentMoniker": "server\\Dto\\RefreshTokenDto.cs",
-              "ToolTip": "F:\\Projects\\E-Commerce Website\\server\\Dto\\RefreshTokenDto.cs",
-              "RelativeToolTip": "server\\Dto\\RefreshTokenDto.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAwAAAAAAAAAA==",
+              "DocumentIndex": 60,
+              "Title": "20260310080708_added-discount-and-modified-schema.cs",
+              "DocumentMoniker": "F:\\Projects\\E-Commerce Website\\server\\Migrations\\20260310080708_added-discount-and-modified-schema.cs",
+              "RelativeDocumentMoniker": "server\\Migrations\\20260310080708_added-discount-and-modified-schema.cs",
+              "ToolTip": "F:\\Projects\\E-Commerce Website\\server\\Migrations\\20260310080708_added-discount-and-modified-schema.cs",
+              "RelativeToolTip": "server\\Migrations\\20260310080708_added-discount-and-modified-schema.cs",
+              "ViewState": "AgIAACUAAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-05T16:28:37.568Z"
+              "WhenOpened": "2026-03-10T08:07:08.707Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 30,
-              "Title": "LoginUserDto.cs",
-              "DocumentMoniker": "F:\\Projects\\E-Commerce Website\\server\\Dto\\LoginUserDto.cs",
-              "RelativeDocumentMoniker": "server\\Dto\\LoginUserDto.cs",
-              "ToolTip": "F:\\Projects\\E-Commerce Website\\server\\Dto\\LoginUserDto.cs",
-              "RelativeToolTip": "server\\Dto\\LoginUserDto.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAIAAAAAAAAAA==",
+              "DocumentIndex": 26,
+              "Title": "IProductRepository.cs",
+              "DocumentMoniker": "F:\\Projects\\E-Commerce Website\\server\\Interface\\Repository\\IProductRepository.cs",
+              "RelativeDocumentMoniker": "server\\Interface\\Repository\\IProductRepository.cs",
+              "ToolTip": "F:\\Projects\\E-Commerce Website\\server\\Interface\\Repository\\IProductRepository.cs",
+              "RelativeToolTip": "server\\Interface\\Repository\\IProductRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAFAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-05T15:46:56.71Z"
+              "WhenOpened": "2026-03-04T04:28:31.884Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 31,
-              "Title": "IUserRepository.cs",
-              "DocumentMoniker": "F:\\Projects\\E-Commerce Website\\server\\Interface\\Repository\\IUserRepository.cs",
-              "RelativeDocumentMoniker": "server\\Interface\\Repository\\IUserRepository.cs",
-              "ToolTip": "F:\\Projects\\E-Commerce Website\\server\\Interface\\Repository\\IUserRepository.cs",
-              "RelativeToolTip": "server\\Interface\\Repository\\IUserRepository.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAARAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-05T15:37:09.626Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 32,
-              "Title": "UserController.cs",
-              "DocumentMoniker": "F:\\Projects\\E-Commerce Website\\server\\Controllers\\UserController.cs",
-              "RelativeDocumentMoniker": "server\\Controllers\\UserController.cs",
-              "ToolTip": "F:\\Projects\\E-Commerce Website\\server\\Controllers\\UserController.cs",
-              "RelativeToolTip": "server\\Controllers\\UserController.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAXAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-05T11:39:46.455Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 33,
+              "DocumentIndex": 27,
               "Title": "ImageDto.cs",
               "DocumentMoniker": "F:\\Projects\\E-Commerce Website\\server\\Dto\\ImageDto.cs",
               "RelativeDocumentMoniker": "server\\Dto\\ImageDto.cs",
@@ -683,7 +633,283 @@
             },
             {
               "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "Pagination.cs",
+              "DocumentMoniker": "F:\\Projects\\E-Commerce Website\\server\\Dto\\Pagination.cs",
+              "RelativeDocumentMoniker": "server\\Dto\\Pagination.cs",
+              "ToolTip": "F:\\Projects\\E-Commerce Website\\server\\Dto\\Pagination.cs",
+              "RelativeToolTip": "server\\Dto\\Pagination.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-06T13:18:55.1Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "CategoryRepository.cs",
+              "DocumentMoniker": "F:\\Projects\\E-Commerce Website\\server\\Repository\\CategoryRepository.cs",
+              "RelativeDocumentMoniker": "server\\Repository\\CategoryRepository.cs",
+              "ToolTip": "F:\\Projects\\E-Commerce Website\\server\\Repository\\CategoryRepository.cs",
+              "RelativeToolTip": "server\\Repository\\CategoryRepository.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAQwA8AAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-06T09:02:37.866Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 56,
+              "Title": "20260306111005_bug-fixed.cs",
+              "DocumentMoniker": "F:\\Projects\\E-Commerce Website\\server\\Migrations\\20260306111005_bug-fixed.cs",
+              "RelativeDocumentMoniker": "server\\Migrations\\20260306111005_bug-fixed.cs",
+              "ToolTip": "F:\\Projects\\E-Commerce Website\\server\\Migrations\\20260306111005_bug-fixed.cs",
+              "RelativeToolTip": "server\\Migrations\\20260306111005_bug-fixed.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-06T11:10:05.941Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "User.cs",
+              "DocumentMoniker": "F:\\Projects\\E-Commerce Website\\server\\Entities\\User.cs",
+              "RelativeDocumentMoniker": "server\\Entities\\User.cs",
+              "ToolTip": "F:\\Projects\\E-Commerce Website\\server\\Entities\\User.cs",
+              "RelativeToolTip": "server\\Entities\\User.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAIA9wBEAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-05T14:38:26.153Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "AutitBaseEntity.cs",
+              "DocumentMoniker": "F:\\Projects\\E-Commerce Website\\server\\Entities\\AutitBaseEntity.cs",
+              "RelativeDocumentMoniker": "server\\Entities\\AutitBaseEntity.cs",
+              "ToolTip": "F:\\Projects\\E-Commerce Website\\server\\Entities\\AutitBaseEntity.cs",
+              "RelativeToolTip": "server\\Entities\\AutitBaseEntity.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-04T03:56:32.022Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "Category.cs",
+              "DocumentMoniker": "F:\\Projects\\E-Commerce Website\\server\\Entities\\Category.cs",
+              "RelativeDocumentMoniker": "server\\Entities\\Category.cs",
+              "ToolTip": "F:\\Projects\\E-Commerce Website\\server\\Entities\\Category.cs",
+              "RelativeToolTip": "server\\Entities\\Category.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-06T08:48:53.242Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 57,
+              "Title": "20260306110657_modified-schema.cs",
+              "DocumentMoniker": "F:\\Projects\\E-Commerce Website\\server\\Migrations\\20260306110657_modified-schema.cs",
+              "RelativeDocumentMoniker": "server\\Migrations\\20260306110657_modified-schema.cs",
+              "ToolTip": "F:\\Projects\\E-Commerce Website\\server\\Migrations\\20260306110657_modified-schema.cs",
+              "RelativeToolTip": "server\\Migrations\\20260306110657_modified-schema.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-06T11:06:57.219Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "Brand.cs",
+              "DocumentMoniker": "F:\\Projects\\E-Commerce Website\\server\\Entities\\Brand.cs",
+              "RelativeDocumentMoniker": "server\\Entities\\Brand.cs",
+              "ToolTip": "F:\\Projects\\E-Commerce Website\\server\\Entities\\Brand.cs",
+              "RelativeToolTip": "server\\Entities\\Brand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-06T08:56:58.288Z"
+            },
+            {
+              "$type": "Document",
               "DocumentIndex": 34,
+              "Title": "Image.cs",
+              "DocumentMoniker": "F:\\Projects\\E-Commerce Website\\server\\Entities\\Image.cs",
+              "RelativeDocumentMoniker": "server\\Entities\\Image.cs",
+              "ToolTip": "F:\\Projects\\E-Commerce Website\\server\\Entities\\Image.cs",
+              "RelativeToolTip": "server\\Entities\\Image.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-05T13:13:51.771Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 58,
+              "Title": "20260306105740_modified-image-nullable.cs",
+              "DocumentMoniker": "F:\\Projects\\E-Commerce Website\\server\\Migrations\\20260306105740_modified-image-nullable.cs",
+              "RelativeDocumentMoniker": "server\\Migrations\\20260306105740_modified-image-nullable.cs",
+              "ToolTip": "F:\\Projects\\E-Commerce Website\\server\\Migrations\\20260306105740_modified-image-nullable.cs",
+              "RelativeToolTip": "server\\Migrations\\20260306105740_modified-image-nullable.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-06T10:57:40.746Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "IImageService.cs",
+              "DocumentMoniker": "F:\\Projects\\E-Commerce Website\\server\\Interface\\Services\\IImageService.cs",
+              "RelativeDocumentMoniker": "server\\Interface\\Services\\IImageService.cs",
+              "ToolTip": "F:\\Projects\\E-Commerce Website\\server\\Interface\\Services\\IImageService.cs",
+              "RelativeToolTip": "server\\Interface\\Services\\IImageService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAcAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-05T13:22:49.327Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "ImageService.cs",
+              "DocumentMoniker": "F:\\Projects\\E-Commerce Website\\server\\Services\\ImageService.cs",
+              "RelativeDocumentMoniker": "server\\Services\\ImageService.cs",
+              "ToolTip": "F:\\Projects\\E-Commerce Website\\server\\Services\\ImageService.cs",
+              "RelativeToolTip": "server\\Services\\ImageService.cs",
+              "ViewState": "AgIAACAAAAAAAAAAAAAgwCEAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-05T13:24:27.783Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "BrandRepository.cs",
+              "DocumentMoniker": "F:\\Projects\\E-Commerce Website\\server\\Repository\\BrandRepository.cs",
+              "RelativeDocumentMoniker": "server\\Repository\\BrandRepository.cs",
+              "ToolTip": "F:\\Projects\\E-Commerce Website\\server\\Repository\\BrandRepository.cs",
+              "RelativeToolTip": "server\\Repository\\BrandRepository.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAqwBEAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-06T09:02:53.06Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "IBrandRepository.cs",
+              "DocumentMoniker": "F:\\Projects\\E-Commerce Website\\server\\Interface\\Repository\\IBrandRepository.cs",
+              "RelativeDocumentMoniker": "server\\Interface\\Repository\\IBrandRepository.cs",
+              "ToolTip": "F:\\Projects\\E-Commerce Website\\server\\Interface\\Repository\\IBrandRepository.cs",
+              "RelativeToolTip": "server\\Interface\\Repository\\IBrandRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-06T09:00:52.403Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "ICategoryRepository.cs",
+              "DocumentMoniker": "F:\\Projects\\E-Commerce Website\\server\\Interface\\Repository\\ICategoryRepository.cs",
+              "RelativeDocumentMoniker": "server\\Interface\\Repository\\ICategoryRepository.cs",
+              "ToolTip": "F:\\Projects\\E-Commerce Website\\server\\Interface\\Repository\\ICategoryRepository.cs",
+              "RelativeToolTip": "server\\Interface\\Repository\\ICategoryRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-06T09:01:19.338Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 59,
+              "Title": "20260306090004_image-mapping.cs",
+              "DocumentMoniker": "F:\\Projects\\E-Commerce Website\\server\\Migrations\\20260306090004_image-mapping.cs",
+              "RelativeDocumentMoniker": "server\\Migrations\\20260306090004_image-mapping.cs",
+              "ToolTip": "F:\\Projects\\E-Commerce Website\\server\\Migrations\\20260306090004_image-mapping.cs",
+              "RelativeToolTip": "server\\Migrations\\20260306090004_image-mapping.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-06T09:00:04.497Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "ImageController.cs",
+              "DocumentMoniker": "F:\\Projects\\E-Commerce Website\\server\\Controllers\\ImageController.cs",
+              "RelativeDocumentMoniker": "server\\Controllers\\ImageController.cs",
+              "ToolTip": "F:\\Projects\\E-Commerce Website\\server\\Controllers\\ImageController.cs",
+              "RelativeToolTip": "server\\Controllers\\ImageController.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAYwBwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-05T13:58:54.965Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "UserDto.cs",
+              "DocumentMoniker": "F:\\Projects\\E-Commerce Website\\server\\Dto\\UserDto.cs",
+              "RelativeDocumentMoniker": "server\\Dto\\UserDto.cs",
+              "ToolTip": "F:\\Projects\\E-Commerce Website\\server\\Dto\\UserDto.cs",
+              "RelativeToolTip": "server\\Dto\\UserDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-05T17:29:58.033Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "20260305165045_added-refreshTokens.cs",
+              "DocumentMoniker": "F:\\Projects\\E-Commerce Website\\server\\Migrations\\20260305165045_added-refreshTokens.cs",
+              "RelativeDocumentMoniker": "server\\Migrations\\20260305165045_added-refreshTokens.cs",
+              "ToolTip": "F:\\Projects\\E-Commerce Website\\server\\Migrations\\20260305165045_added-refreshTokens.cs",
+              "RelativeToolTip": "server\\Migrations\\20260305165045_added-refreshTokens.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-05T16:50:45.253Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "IJwtHelper.cs",
+              "DocumentMoniker": "F:\\Projects\\E-Commerce Website\\server\\Helper\\IJwtHelper.cs",
+              "RelativeDocumentMoniker": "server\\Helper\\IJwtHelper.cs",
+              "ToolTip": "F:\\Projects\\E-Commerce Website\\server\\Helper\\IJwtHelper.cs",
+              "RelativeToolTip": "server\\Helper\\IJwtHelper.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-05T15:20:11.555Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "JwtHelper.cs",
+              "DocumentMoniker": "F:\\Projects\\E-Commerce Website\\server\\Helper\\JwtHelper.cs",
+              "RelativeDocumentMoniker": "server\\Helper\\JwtHelper.cs",
+              "ToolTip": "F:\\Projects\\E-Commerce Website\\server\\Helper\\JwtHelper.cs",
+              "RelativeToolTip": "server\\Helper\\JwtHelper.cs",
+              "ViewState": "AgIAAC8AAAAAAAAAAAAgwD4AAABtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-05T14:50:20.206Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "RefreshTokenDto.cs",
+              "DocumentMoniker": "F:\\Projects\\E-Commerce Website\\server\\Dto\\RefreshTokenDto.cs",
+              "RelativeDocumentMoniker": "server\\Dto\\RefreshTokenDto.cs",
+              "ToolTip": "F:\\Projects\\E-Commerce Website\\server\\Dto\\RefreshTokenDto.cs",
+              "RelativeToolTip": "server\\Dto\\RefreshTokenDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-05T16:28:37.568Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "LoginUserDto.cs",
+              "DocumentMoniker": "F:\\Projects\\E-Commerce Website\\server\\Dto\\LoginUserDto.cs",
+              "RelativeDocumentMoniker": "server\\Dto\\LoginUserDto.cs",
+              "ToolTip": "F:\\Projects\\E-Commerce Website\\server\\Dto\\LoginUserDto.cs",
+              "RelativeToolTip": "server\\Dto\\LoginUserDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-05T15:46:56.71Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
               "Title": "UserRoles.cs",
               "DocumentMoniker": "F:\\Projects\\E-Commerce Website\\server\\Utils\\UserRoles.cs",
               "RelativeDocumentMoniker": "server\\Utils\\UserRoles.cs",
@@ -695,7 +921,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 42,
+              "DocumentIndex": 53,
               "Title": "20260305145609_added-roles.cs",
               "DocumentMoniker": "F:\\Projects\\E-Commerce Website\\server\\Migrations\\20260305145609_added-roles.cs",
               "RelativeDocumentMoniker": "server\\Migrations\\20260305145609_added-roles.cs",
@@ -707,7 +933,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 43,
+              "DocumentIndex": 54,
               "Title": "20260305141331_image-entity.cs",
               "DocumentMoniker": "F:\\Projects\\E-Commerce Website\\server\\Migrations\\20260305141331_image-entity.cs",
               "RelativeDocumentMoniker": "server\\Migrations\\20260305141331_image-entity.cs",
@@ -719,7 +945,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 35,
+              "DocumentIndex": 47,
               "Title": "appsettings.json",
               "DocumentMoniker": "F:\\Projects\\E-Commerce Website\\server\\appsettings.json",
               "RelativeDocumentMoniker": "server\\appsettings.json",
@@ -731,7 +957,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 36,
+              "DocumentIndex": 48,
               "Title": "20260305140509_image-entity.cs",
               "DocumentMoniker": "F:\\Projects\\E-Commerce Website\\server\\Migrations\\20260305140509_image-entity.cs",
               "RelativeDocumentMoniker": "server\\Migrations\\20260305140509_image-entity.cs",
@@ -743,19 +969,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 37,
-              "Title": "GenericRepository.cs",
-              "DocumentMoniker": "F:\\Projects\\E-Commerce Website\\server\\Repository\\GenericRepository.cs",
-              "RelativeDocumentMoniker": "server\\Repository\\GenericRepository.cs",
-              "ToolTip": "F:\\Projects\\E-Commerce Website\\server\\Repository\\GenericRepository.cs",
-              "RelativeToolTip": "server\\Repository\\GenericRepository.cs",
-              "ViewState": "AgIAABoAAAAAAAAAAAAgwCoAAAAaAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-04T04:19:56.622Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 38,
+              "DocumentIndex": 49,
               "Title": "IGenericRepository.cs",
               "DocumentMoniker": "F:\\Projects\\E-Commerce Website\\server\\Interface\\Repository\\IGenericRepository.cs",
               "RelativeDocumentMoniker": "server\\Interface\\Repository\\IGenericRepository.cs",
@@ -767,7 +981,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 40,
+              "DocumentIndex": 51,
               "Title": "IImageRepository.cs",
               "DocumentMoniker": "F:\\Projects\\E-Commerce Website\\server\\Interface\\Repository\\IImageRepository.cs",
               "RelativeDocumentMoniker": "server\\Interface\\Repository\\IImageRepository.cs",
@@ -779,7 +993,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 39,
+              "DocumentIndex": 50,
               "Title": "ImageRepository.cs",
               "DocumentMoniker": "F:\\Projects\\E-Commerce Website\\server\\Repository\\ImageRepository.cs",
               "RelativeDocumentMoniker": "server\\Repository\\ImageRepository.cs",
@@ -791,7 +1005,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 44,
+              "DocumentIndex": 55,
               "Title": "20260305115117_InitialCreate.cs",
               "DocumentMoniker": "F:\\Projects\\E-Commerce Website\\server\\Migrations\\20260305115117_InitialCreate.cs",
               "RelativeDocumentMoniker": "server\\Migrations\\20260305115117_InitialCreate.cs",

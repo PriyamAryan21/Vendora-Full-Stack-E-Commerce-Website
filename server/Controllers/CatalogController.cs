@@ -1,4 +1,5 @@
-﻿using Microsoft.AspNetCore.Authorization;
+﻿using AutoMapper;
+using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Http;
 using Microsoft.AspNetCore.Mvc;
 using server.Dto;
@@ -15,9 +16,11 @@ namespace server.Controllers
     public class CatalogController : ControllerBase
     {
         private readonly ICatalogService catalogService;
-        public CatalogController(ICatalogService catalogService)
+        private readonly IMapper mapper;
+        public CatalogController(ICatalogService catalogService, IMapper mapper)
         {
             this.catalogService = catalogService;
+            this.mapper = mapper;
         }
 
         #region product api
@@ -27,8 +30,17 @@ namespace server.Controllers
         public async Task<ActionResult<ResponseDto>> GetAllProduct(CatalogSpec req)
         {
             ResponseDto response = new ResponseDto();
-            Pagination<Product> products = await catalogService.GetAllProducts(req);
-            response.Data = products;
+            ProductPagination products = await catalogService.GetAllProducts(req);
+            response.Data = new ProductPaginationRes()
+            {
+                PageIndex = products.PageIndex,
+                PageSize = products.PageSize,
+                Count = products.Count,
+                Data = mapper.Map<IReadOnlyList<ProductResDto>>(products.Data),
+                MinPrice = products.MinPrice,
+                MaxPrice = products.MaxPrice
+
+            };
             return Ok(response);
         }
 
@@ -76,7 +88,8 @@ namespace server.Controllers
         {
             ResponseDto response = new ResponseDto();
             IEnumerable<Category> categories = await catalogService.GetAllCategories();
-            response.Data = categories;
+            response.Data = mapper.Map<IEnumerable<CategoryResDto>>(categories);
+
             return Ok(response);
         }
 
@@ -124,7 +137,7 @@ namespace server.Controllers
         {
             ResponseDto response = new ResponseDto();
             IEnumerable<Brand> brands = await catalogService.GetAllBrands();
-            response.Data = brands;
+            response.Data = mapper.Map<IEnumerable<BrandResDto>>(brands);
             return Ok(response);
         }
 

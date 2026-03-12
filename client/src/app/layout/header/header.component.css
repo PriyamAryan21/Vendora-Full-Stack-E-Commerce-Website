@@ -2,8 +2,11 @@
     border-bottom: 1px solid #5c6c75;
 }
 
-.app-icon>img{
+.app-icon{
+    padding-bottom: 15px;
+    img{
         height: 3.5rem;
+    }
 }
 .search-form{
     margin-left: 35px;

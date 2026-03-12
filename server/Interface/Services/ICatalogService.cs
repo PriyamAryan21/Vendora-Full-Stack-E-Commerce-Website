@@ -6,7 +6,7 @@ namespace server.Interface.Services
     public interface ICatalogService
     {
         //Product
-        Task<Pagination<Product>> GetAllProducts(CatalogSpec req);
+        Task<ProductPagination> GetAllProducts(CatalogSpec req);
         Task<Product> CreateProduct(CreateProductReq inData);
         Task DeleteProduct(int productId);
 

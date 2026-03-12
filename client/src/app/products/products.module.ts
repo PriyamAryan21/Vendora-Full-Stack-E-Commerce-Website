@@ -12,7 +12,9 @@ import { MatButtonToggleModule } from '@angular/material/button-toggle'
 import { MatSliderModule } from '@angular/material/slider';
 import { SharedModule } from '../shared/shared.module';
 import { SortHeaderComponent } from './sort-header/sort-header.component';
-import { MatSelectModule } from '@angular/material/select'
+import { MatSelectModule } from '@angular/material/select';
+import { ProductCardComponent } from './product-card/product-card.component'
+import { MatCardModule } from '@angular/material/card';
  
 
 @NgModule({
@@ -20,7 +22,8 @@ import { MatSelectModule } from '@angular/material/select'
     ProductsComponent,
     PaginationComponent,
     FiltersComponent,
-    SortHeaderComponent
+    SortHeaderComponent,
+    ProductCardComponent
   ],
   imports: [
     CommonModule,
@@ -31,7 +34,8 @@ import { MatSelectModule } from '@angular/material/select'
     MatButtonToggleModule,
     MatSliderModule,
     SharedModule,
-    MatSelectModule
+    MatSelectModule,
+    MatCardModule
   ]
 })
 export class ProductsModule { }

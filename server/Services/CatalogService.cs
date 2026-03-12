@@ -56,8 +56,13 @@ namespace server.Services
 
             Product newProduct = mapper.Map<Product>(inData);
             newProduct.Brand = brand;
-            newProduct.category = category;
+            newProduct.Category = category;
             newProduct.Thumbnail = image;
+            newProduct.OriginalPrice = inData.Price;
+            newProduct.Description = inData.Description;
+            newProduct.StockQuantity = inData.StockQuantity;
+            newProduct.IsFeatured = inData.IsFeatured;
+
 
             return await this.productRepository.AddAsync(newProduct);
         }
@@ -100,7 +105,7 @@ namespace server.Services
             return await categoryRepository.GetAllIncludingImage();
         }
 
-        public async Task<Pagination<Product>> GetAllProducts(CatalogSpec inData)
+        public async Task<ProductPagination> GetAllProducts(CatalogSpec inData)
         {
             return await productRepository.GetAllIncludingChildEntities(inData);
         }

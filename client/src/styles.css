@@ -43,4 +43,8 @@ body { margin: 0; font-family: Roboto, "Helvetica Neue", sans-serif; }
     border-color: var(--primary-color)!important;
 }
 
-
+.product-grid-3{
+    display: grid;
+    grid-template-columns: auto auto auto;
+    row-gap: 1rem;
+}

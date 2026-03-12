@@ -53,12 +53,4 @@ export class HomePageComponent {
     autoplay:true,
     autoplaySpeed:1000
   }
-  slidesStore = signal<any[]>([
-    { id: 'slide-1', src: '/assets/Audio & Home Theater.png', alt: 'Audio & Home Theatre', title:"Audio & Home Theatre" },
-    { id: 'slide-2', src: '/assets/Wearable Technology.png', alt: 'Wearable Technology', title:"Wearable Technology" },
-    { id: 'slide-3', src: '/assets/Camera.png', alt: 'Camera', title:"Camera" },
-    { id: 'slide-4', src: '/assets/Computers.png', alt: 'Computers', title:"Computers" },
-    { id: 'slide-5', src: '/assets/TV & Video.png', alt: 'TV & Video', title:"TV & Video" },
-    { id: 'slide-6', src: '/assets/mobile.png', alt: 'Mobile', title:"Mobile" },
-  ]);
 }

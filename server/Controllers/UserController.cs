@@ -15,7 +15,7 @@ namespace server.Controllers
 
         [HttpGet]
         [Route("getallusers")]
-        [Authorize(Roles = "ADMIN")]
+        //[Authorize(Roles = "ADMIN")]
         public async Task<ActionResult<ResponseDto>> GetAll()
         {
             ResponseDto responseDto = new ResponseDto();

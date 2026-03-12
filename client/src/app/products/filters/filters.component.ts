@@ -1,42 +1,35 @@
-import { Component, EventEmitter, Input, Output } from '@angular/core';
+import { Component, EventEmitter, Input, OnInit, Output } from '@angular/core';
 import { BrandResDto, CategoryResDto } from '../../core/Models/catalog';
+import { Observable, tap } from 'rxjs';
+import { Store } from '@ngrx/store';
+import { selectBrands, selectCategories } from '../../redux/catalog/catalog.selector';
+import { loadBrands } from '../../redux/catalog/catalog.action';
 
 @Component({
   selector: 'app-filters',
   templateUrl: './filters.component.html',
   styleUrl: './filters.component.css'
 })
-export class FiltersComponent {
-  categories:CategoryResDto[]=[
-    {
-      id:1,
-      name:'TV',
-      image:null
-    },
-    {
-      id:2,
-      name:'Mobile',
-      image:null
-    },
-    {
-      id:3,
-      name:'Camera',
-      image:null
-    },
-    {
-      id:4,
-      name:'Computer',
-      image:null
-    }
-  ]
+export class FiltersComponent implements OnInit {
+  categories$:Observable<CategoryResDto[]>
+  
+  brands$:Observable<BrandResDto[]>
+  
+  constructor(private store:Store){
+    this.categories$ = this.store.select(selectCategories);
+    this.brands$ = this.store.select(selectBrands);
+  }
 
-  brands:BrandResDto[]=[
-    {
-      id:1,
-      name:'Xiaomi',
-      image:null
-    }
-  ]
+  ngOnInit(): void {
+      this.brands$.pipe(
+        tap(brands=>{
+          if(brands.length===0){
+            this.store.dispatch(loadBrands());
+          }
+        })
+      ).subscribe()
+  }
+
 
   ratings=[
     {value: 5, selected: false},
@@ -52,10 +45,10 @@ export class FiltersComponent {
   @Input() selectedStockType:boolean=true;
   @Input() selectedRating:number[]=[];
 
-  @Input() minPrice:number=0;
-  @Input() maxPrice:number=4000;
-  @Input() selectedMinPrice:number=this.minPrice;
-  @Input() selectedMaxPrice:number=this.maxPrice;
+  @Input() minPrice!:number;
+  @Input() maxPrice!:number;
+  @Input() selectedMinPrice!:number;
+  @Input() selectedMaxPrice!:number;
 
   @Output() filtersChanged = new EventEmitter<any>();
 
@@ -108,13 +101,13 @@ export class FiltersComponent {
 
   applyFilters(){
     const selectedFilters ={
-      categoryId: this.selectedCategoryIds,
-      brandId: this.selectedBrandIds,
-      minPrice: this.selectedMinPrice,
-      maxPrice: this.selectedMaxPrice,
-      stockType: this.selectedStockType,
-      ratings: this.selectedRating
-    };
+  categoryIds: this.selectedCategoryIds,
+  brandIds: this.selectedBrandIds,
+  minPrice: this.selectedMinPrice,
+  maxPrice: this.selectedMaxPrice,
+  stockType: this.selectedStockType,
+  ratings: this.selectedRating
+};
 
     this.filtersChanged.emit(selectedFilters);
   }

@@ -1,14 +1,16 @@
 import { createReducer, on } from "@ngrx/store";
-import { CategoryResDto } from "../../core/Models/catalog";
-import { loadCategories, loadCategoriesFailure, loadCategoriesSuccess } from "./catalog.action";
+import { BrandResDto, CategoryResDto } from "../../core/Models/catalog";
+import { loadBrandFailure, loadBrands, loadBrandSuccess, loadCategories, loadCategoriesFailure, loadCategoriesSuccess } from "./catalog.action";
 
 export interface CatalogState{
     categories:CategoryResDto[],
+    brands:BrandResDto[],
     error:any
 }
 
 const initialState:CatalogState={
     categories:[],
+    brands:[],
     error:null
 }
 
@@ -23,6 +25,20 @@ export const catalogReducer = createReducer(
         }
     )),
     on(loadCategoriesFailure,(state,{error})=>(
+        {
+            ...state,
+            error
+        }
+    )),
+    on(loadBrands,(state)=>({...state})),
+    on(loadBrandSuccess,(state,{brands})=>(
+        {
+            ...state,
+            brands,
+            error:null
+        }
+    )),
+    on(loadBrandFailure,(state,{error})=>(
         {
             ...state,
             error
