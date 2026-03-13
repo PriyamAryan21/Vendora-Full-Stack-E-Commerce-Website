@@ -13,10 +13,7 @@ import { StoreModule } from '@ngrx/store';
 import { appEffects, store } from './redux/store';
 import { EffectsModule } from '@ngrx/effects';
 import { SharedModule } from './shared/shared.module';
-import { appInitializer } from './core/helper/app.initializer';
-import { AuthService } from './core/Services/auth.service';
 import { JwtModule } from '@auth0/angular-jwt'
-import { AuthInterceptor } from './core/interceptor/auth.interceptor';
 
 @NgModule({
   declarations: [
@@ -31,14 +28,7 @@ import { AuthInterceptor } from './core/interceptor/auth.interceptor';
     HttpClientModule,
     StoreModule.forRoot(store),
     EffectsModule.forRoot(appEffects),
-    SharedModule,
-    JwtModule.forRoot({
-      config:{
-        tokenGetter: ()=> localStorage.getItem('accesstoken'),
-        allowedDomains: ["example.com"],
-        disallowedRoutes: ["http://example.com/examplebadroute/"]
-      }
-    })
+    SharedModule
   ],
   providers: [
     {
@@ -50,21 +40,10 @@ import { AuthInterceptor } from './core/interceptor/auth.interceptor';
       useValue:environment.imageBaseApi
     },
     {
-      provide:APP_INITIALIZER,
-      useFactory:appInitializer,
-      multi:true,
-      deps:[AuthService]
-    },
-    {
       provide:HTTP_INTERCEPTORS,
       useClass:apiInterceptor,
       multi:true
     },
-    {
-      provide : HTTP_INTERCEPTORS,
-      useClass: AuthInterceptor,
-      multi:true
-    }
   ],
   bootstrap: [AppComponent]
 })

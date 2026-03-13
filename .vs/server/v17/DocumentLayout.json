@@ -3,6 +3,14 @@
   "WorkspaceRootPath": "F:\\Projects\\E-Commerce Website\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|F:\\Projects\\E-Commerce Website\\server\\Migrations\\20260313045755_updated-user-entity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:server\\Migrations\\20260313045755_updated-user-entity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2441FC08-F389-4FB5-B8C9-43538EACC0FC}|server\\server.csproj|f:\\projects\\e-commerce website\\server\\entities\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2441FC08-F389-4FB5-B8C9-43538EACC0FC}|server\\server.csproj|solutionrelative:server\\entities\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{2441FC08-F389-4FB5-B8C9-43538EACC0FC}|server\\server.csproj|f:\\projects\\e-commerce website\\server\\mapper\\mappingprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{2441FC08-F389-4FB5-B8C9-43538EACC0FC}|server\\server.csproj|solutionrelative:server\\mapper\\mappingprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
@@ -121,10 +129,6 @@
     {
       "AbsoluteMoniker": "D:0:0:{2441FC08-F389-4FB5-B8C9-43538EACC0FC}|server\\server.csproj|f:\\projects\\e-commerce website\\server\\entities\\autitbaseentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{2441FC08-F389-4FB5-B8C9-43538EACC0FC}|server\\server.csproj|solutionrelative:server\\entities\\autitbaseentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{2441FC08-F389-4FB5-B8C9-43538EACC0FC}|server\\server.csproj|f:\\projects\\e-commerce website\\server\\entities\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{2441FC08-F389-4FB5-B8C9-43538EACC0FC}|server\\server.csproj|solutionrelative:server\\entities\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{2441FC08-F389-4FB5-B8C9-43538EACC0FC}|server\\server.csproj|f:\\projects\\e-commerce website\\server\\entities\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -254,7 +258,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 3,
+          "SelectedChildIndex": 1,
           "Children": [
             {
               "$type": "Bookmark",
@@ -262,46 +266,33 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "IWishListRepository.cs",
-              "DocumentMoniker": "F:\\Projects\\E-Commerce Website\\server\\Interface\\Repository\\IWishListRepository.cs",
-              "RelativeDocumentMoniker": "server\\Interface\\Repository\\IWishListRepository.cs",
-              "ToolTip": "F:\\Projects\\E-Commerce Website\\server\\Interface\\Repository\\IWishListRepository.cs",
-              "RelativeToolTip": "server\\Interface\\Repository\\IWishListRepository.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAApAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-11T17:51:21.856Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "WishListRepository.cs",
-              "DocumentMoniker": "F:\\Projects\\E-Commerce Website\\server\\Repository\\WishListRepository.cs",
-              "RelativeDocumentMoniker": "server\\Repository\\WishListRepository.cs",
-              "ToolTip": "F:\\Projects\\E-Commerce Website\\server\\Repository\\WishListRepository.cs",
-              "RelativeToolTip": "server\\Repository\\WishListRepository.cs",
-              "ViewState": "AgIAAAcAAAAAAAAAAAAzwBsAAAAtAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-11T17:56:20.89Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
               "DocumentIndex": 0,
+              "Title": "20260313045755_updated-user-entity.cs",
+              "DocumentMoniker": "F:\\Projects\\E-Commerce Website\\server\\Migrations\\20260313045755_updated-user-entity.cs",
+              "RelativeDocumentMoniker": "server\\Migrations\\20260313045755_updated-user-entity.cs",
+              "ToolTip": "F:\\Projects\\E-Commerce Website\\server\\Migrations\\20260313045755_updated-user-entity.cs",
+              "RelativeToolTip": "server\\Migrations\\20260313045755_updated-user-entity.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-13T04:57:55.85Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
               "Title": "MappingProfile.cs",
               "DocumentMoniker": "F:\\Projects\\E-Commerce Website\\server\\Mapper\\MappingProfile.cs",
               "RelativeDocumentMoniker": "server\\Mapper\\MappingProfile.cs",
               "ToolTip": "F:\\Projects\\E-Commerce Website\\server\\Mapper\\MappingProfile.cs",
               "RelativeToolTip": "server\\Mapper\\MappingProfile.cs",
-              "ViewState": "AgIAAAgAAAAAAAAAAAAgwBEAAAA6AAAAAAAAAA==",
+              "ViewState": "AgIAAAgAAAAAAAAAAAA3wBEAAAA6AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-03-05T14:39:16.476Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 7,
               "Title": "WishListController.cs",
               "DocumentMoniker": "F:\\Projects\\E-Commerce Website\\server\\Controllers\\WishListController.cs",
               "RelativeDocumentMoniker": "server\\Controllers\\WishListController.cs",
@@ -309,12 +300,11 @@
               "RelativeToolTip": "server\\Controllers\\WishListController.cs",
               "ViewState": "AgIAAAoAAAAAAAAAAAAAACAAAAAZAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-11T18:27:48.416Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-03-11T18:27:48.416Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 8,
+              "DocumentIndex": 10,
               "Title": "Program.cs",
               "DocumentMoniker": "F:\\Projects\\E-Commerce Website\\server\\Program.cs",
               "RelativeDocumentMoniker": "server\\Program.cs",
@@ -326,7 +316,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 60,
+              "DocumentIndex": 61,
               "Title": "20260311184617_wishlist-services-added.cs",
               "DocumentMoniker": "F:\\Projects\\E-Commerce Website\\server\\Migrations\\20260311184617_wishlist-services-added.cs",
               "RelativeDocumentMoniker": "server\\Migrations\\20260311184617_wishlist-services-added.cs",
@@ -338,7 +328,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 8,
               "Title": "WishList.cs",
               "DocumentMoniker": "F:\\Projects\\E-Commerce Website\\server\\Entities\\WishList.cs",
               "RelativeDocumentMoniker": "server\\Entities\\WishList.cs",
@@ -346,12 +336,11 @@
               "RelativeToolTip": "server\\Entities\\WishList.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-11T17:42:39.761Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-03-11T17:42:39.761Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 6,
               "Title": "IWishListService.cs",
               "DocumentMoniker": "F:\\Projects\\E-Commerce Website\\server\\Interface\\Services\\IWishListService.cs",
               "RelativeDocumentMoniker": "server\\Interface\\Services\\IWishListService.cs",
@@ -359,12 +348,11 @@
               "RelativeToolTip": "server\\Interface\\Services\\IWishListService.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAZAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-11T18:06:46.262Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-03-11T18:06:46.262Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 5,
               "Title": "WishListService.cs",
               "DocumentMoniker": "F:\\Projects\\E-Commerce Website\\server\\Services\\WishListService.cs",
               "RelativeDocumentMoniker": "server\\Services\\WishListService.cs",
@@ -372,12 +360,48 @@
               "RelativeToolTip": "server\\Services\\WishListService.cs",
               "ViewState": "AgIAABEAAAAAAAAAAAAAACEAAAA7AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-11T18:13:04.055Z",
+              "WhenOpened": "2026-03-11T18:13:04.055Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "User.cs",
+              "DocumentMoniker": "F:\\Projects\\E-Commerce Website\\server\\Entities\\User.cs",
+              "RelativeDocumentMoniker": "server\\Entities\\User.cs",
+              "ToolTip": "F:\\Projects\\E-Commerce Website\\server\\Entities\\User.cs",
+              "RelativeToolTip": "server\\Entities\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAmwAoAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-05T14:38:26.153Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
+              "DocumentIndex": 3,
+              "Title": "WishListRepository.cs",
+              "DocumentMoniker": "F:\\Projects\\E-Commerce Website\\server\\Repository\\WishListRepository.cs",
+              "RelativeDocumentMoniker": "server\\Repository\\WishListRepository.cs",
+              "ToolTip": "F:\\Projects\\E-Commerce Website\\server\\Repository\\WishListRepository.cs",
+              "RelativeToolTip": "server\\Repository\\WishListRepository.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAzwBsAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T17:56:20.89Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "IWishListRepository.cs",
+              "DocumentMoniker": "F:\\Projects\\E-Commerce Website\\server\\Interface\\Repository\\IWishListRepository.cs",
+              "RelativeDocumentMoniker": "server\\Interface\\Repository\\IWishListRepository.cs",
+              "ToolTip": "F:\\Projects\\E-Commerce Website\\server\\Interface\\Repository\\IWishListRepository.cs",
+              "RelativeToolTip": "server\\Interface\\Repository\\IWishListRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T17:51:21.856Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
               "Title": "GenericRepository.cs",
               "DocumentMoniker": "F:\\Projects\\E-Commerce Website\\server\\Repository\\GenericRepository.cs",
               "RelativeDocumentMoniker": "server\\Repository\\GenericRepository.cs",
@@ -389,7 +413,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 10,
+              "DocumentIndex": 12,
               "Title": "WishListItemDto.cs",
               "DocumentMoniker": "F:\\Projects\\E-Commerce Website\\server\\Dto\\WishListItemDto.cs",
               "RelativeDocumentMoniker": "server\\Dto\\WishListItemDto.cs",
@@ -401,7 +425,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 9,
+              "DocumentIndex": 11,
               "Title": "UserController.cs",
               "DocumentMoniker": "F:\\Projects\\E-Commerce Website\\server\\Controllers\\UserController.cs",
               "RelativeDocumentMoniker": "server\\Controllers\\UserController.cs",
@@ -413,7 +437,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 11,
+              "DocumentIndex": 13,
               "Title": "WishListItemRepository.cs",
               "DocumentMoniker": "F:\\Projects\\E-Commerce Website\\server\\Repository\\WishListItemRepository.cs",
               "RelativeDocumentMoniker": "server\\Repository\\WishListItemRepository.cs",
@@ -425,7 +449,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 12,
+              "DocumentIndex": 14,
               "Title": "IWishListItemRepository.cs",
               "DocumentMoniker": "F:\\Projects\\E-Commerce Website\\server\\Interface\\Repository\\IWishListItemRepository.cs",
               "RelativeDocumentMoniker": "server\\Interface\\Repository\\IWishListItemRepository.cs",
@@ -437,7 +461,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 13,
+              "DocumentIndex": 15,
               "Title": "IUserRepository.cs",
               "DocumentMoniker": "F:\\Projects\\E-Commerce Website\\server\\Interface\\Repository\\IUserRepository.cs",
               "RelativeDocumentMoniker": "server\\Interface\\Repository\\IUserRepository.cs",
@@ -449,7 +473,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 15,
+              "DocumentIndex": 17,
               "Title": "WishListItem.cs",
               "DocumentMoniker": "F:\\Projects\\E-Commerce Website\\server\\Entities\\WishListItem.cs",
               "RelativeDocumentMoniker": "server\\Entities\\WishListItem.cs",
@@ -461,7 +485,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 14,
+              "DocumentIndex": 16,
               "Title": "DataContex.cs",
               "DocumentMoniker": "F:\\Projects\\E-Commerce Website\\server\\Data\\DataContex.cs",
               "RelativeDocumentMoniker": "server\\Data\\DataContex.cs",
@@ -473,7 +497,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 17,
+              "DocumentIndex": 19,
               "Title": "ProductRepository.cs",
               "DocumentMoniker": "F:\\Projects\\E-Commerce Website\\server\\Repository\\ProductRepository.cs",
               "RelativeDocumentMoniker": "server\\Repository\\ProductRepository.cs",
@@ -485,7 +509,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 16,
+              "DocumentIndex": 18,
               "Title": "CatalogService.cs",
               "DocumentMoniker": "F:\\Projects\\E-Commerce Website\\server\\Services\\CatalogService.cs",
               "RelativeDocumentMoniker": "server\\Services\\CatalogService.cs",
@@ -497,7 +521,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 18,
+              "DocumentIndex": 20,
               "Title": "CatalogController.cs",
               "DocumentMoniker": "F:\\Projects\\E-Commerce Website\\server\\Controllers\\CatalogController.cs",
               "RelativeDocumentMoniker": "server\\Controllers\\CatalogController.cs",
@@ -509,7 +533,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 20,
+              "DocumentIndex": 22,
               "Title": "CatalogDTOs.cs",
               "DocumentMoniker": "F:\\Projects\\E-Commerce Website\\server\\Dto\\CatalogDTOs.cs",
               "RelativeDocumentMoniker": "server\\Dto\\CatalogDTOs.cs",
@@ -521,7 +545,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 24,
+              "DocumentIndex": 26,
               "Title": "ProductReview.cs",
               "DocumentMoniker": "F:\\Projects\\E-Commerce Website\\server\\Entities\\ProductReview.cs",
               "RelativeDocumentMoniker": "server\\Entities\\ProductReview.cs",
@@ -533,7 +557,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 23,
+              "DocumentIndex": 25,
               "Title": "Product.cs",
               "DocumentMoniker": "F:\\Projects\\E-Commerce Website\\server\\Entities\\Product.cs",
               "RelativeDocumentMoniker": "server\\Entities\\Product.cs",
@@ -545,7 +569,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 22,
+              "DocumentIndex": 24,
               "Title": "UserRepository.cs",
               "DocumentMoniker": "F:\\Projects\\E-Commerce Website\\server\\Repository\\UserRepository.cs",
               "RelativeDocumentMoniker": "server\\Repository\\UserRepository.cs",
@@ -557,7 +581,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 21,
+              "DocumentIndex": 23,
               "Title": "AuthController.cs",
               "DocumentMoniker": "F:\\Projects\\E-Commerce Website\\server\\Controllers\\AuthController.cs",
               "RelativeDocumentMoniker": "server\\Controllers\\AuthController.cs",
@@ -569,7 +593,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 19,
+              "DocumentIndex": 21,
               "Title": "ICatalogService.cs",
               "DocumentMoniker": "F:\\Projects\\E-Commerce Website\\server\\Interface\\Services\\ICatalogService.cs",
               "RelativeDocumentMoniker": "server\\Interface\\Services\\ICatalogService.cs",
@@ -581,7 +605,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 59,
+              "DocumentIndex": 60,
               "Title": "20260310080708_added-discount-and-modified-schema.cs",
               "DocumentMoniker": "F:\\Projects\\E-Commerce Website\\server\\Migrations\\20260310080708_added-discount-and-modified-schema.cs",
               "RelativeDocumentMoniker": "server\\Migrations\\20260310080708_added-discount-and-modified-schema.cs",
@@ -593,7 +617,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 25,
+              "DocumentIndex": 27,
               "Title": "IProductRepository.cs",
               "DocumentMoniker": "F:\\Projects\\E-Commerce Website\\server\\Interface\\Repository\\IProductRepository.cs",
               "RelativeDocumentMoniker": "server\\Interface\\Repository\\IProductRepository.cs",
@@ -605,7 +629,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 26,
+              "DocumentIndex": 28,
               "Title": "ImageDto.cs",
               "DocumentMoniker": "F:\\Projects\\E-Commerce Website\\server\\Dto\\ImageDto.cs",
               "RelativeDocumentMoniker": "server\\Dto\\ImageDto.cs",
@@ -617,7 +641,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 27,
+              "DocumentIndex": 29,
               "Title": "Pagination.cs",
               "DocumentMoniker": "F:\\Projects\\E-Commerce Website\\server\\Dto\\Pagination.cs",
               "RelativeDocumentMoniker": "server\\Dto\\Pagination.cs",
@@ -629,7 +653,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 28,
+              "DocumentIndex": 30,
               "Title": "CategoryRepository.cs",
               "DocumentMoniker": "F:\\Projects\\E-Commerce Website\\server\\Repository\\CategoryRepository.cs",
               "RelativeDocumentMoniker": "server\\Repository\\CategoryRepository.cs",
@@ -641,7 +665,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 55,
+              "DocumentIndex": 56,
               "Title": "20260306111005_bug-fixed.cs",
               "DocumentMoniker": "F:\\Projects\\E-Commerce Website\\server\\Migrations\\20260306111005_bug-fixed.cs",
               "RelativeDocumentMoniker": "server\\Migrations\\20260306111005_bug-fixed.cs",
@@ -653,19 +677,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 30,
-              "Title": "User.cs",
-              "DocumentMoniker": "F:\\Projects\\E-Commerce Website\\server\\Entities\\User.cs",
-              "RelativeDocumentMoniker": "server\\Entities\\User.cs",
-              "ToolTip": "F:\\Projects\\E-Commerce Website\\server\\Entities\\User.cs",
-              "RelativeToolTip": "server\\Entities\\User.cs",
-              "ViewState": "AgIAAAcAAAAAAAAAAIA9wBEAAAA4AAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-05T14:38:26.153Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 29,
+              "DocumentIndex": 31,
               "Title": "AutitBaseEntity.cs",
               "DocumentMoniker": "F:\\Projects\\E-Commerce Website\\server\\Entities\\AutitBaseEntity.cs",
               "RelativeDocumentMoniker": "server\\Entities\\AutitBaseEntity.cs",
@@ -677,7 +689,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 31,
+              "DocumentIndex": 32,
               "Title": "Category.cs",
               "DocumentMoniker": "F:\\Projects\\E-Commerce Website\\server\\Entities\\Category.cs",
               "RelativeDocumentMoniker": "server\\Entities\\Category.cs",
@@ -689,7 +701,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 56,
+              "DocumentIndex": 57,
               "Title": "20260306110657_modified-schema.cs",
               "DocumentMoniker": "F:\\Projects\\E-Commerce Website\\server\\Migrations\\20260306110657_modified-schema.cs",
               "RelativeDocumentMoniker": "server\\Migrations\\20260306110657_modified-schema.cs",
@@ -701,7 +713,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 32,
+              "DocumentIndex": 33,
               "Title": "Brand.cs",
               "DocumentMoniker": "F:\\Projects\\E-Commerce Website\\server\\Entities\\Brand.cs",
               "RelativeDocumentMoniker": "server\\Entities\\Brand.cs",
@@ -713,7 +725,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 33,
+              "DocumentIndex": 34,
               "Title": "Image.cs",
               "DocumentMoniker": "F:\\Projects\\E-Commerce Website\\server\\Entities\\Image.cs",
               "RelativeDocumentMoniker": "server\\Entities\\Image.cs",
@@ -725,7 +737,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 57,
+              "DocumentIndex": 58,
               "Title": "20260306105740_modified-image-nullable.cs",
               "DocumentMoniker": "F:\\Projects\\E-Commerce Website\\server\\Migrations\\20260306105740_modified-image-nullable.cs",
               "RelativeDocumentMoniker": "server\\Migrations\\20260306105740_modified-image-nullable.cs",
@@ -737,7 +749,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 36,
+              "DocumentIndex": 37,
               "Title": "IImageService.cs",
               "DocumentMoniker": "F:\\Projects\\E-Commerce Website\\server\\Interface\\Services\\IImageService.cs",
               "RelativeDocumentMoniker": "server\\Interface\\Services\\IImageService.cs",
@@ -749,7 +761,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 35,
+              "DocumentIndex": 36,
               "Title": "ImageService.cs",
               "DocumentMoniker": "F:\\Projects\\E-Commerce Website\\server\\Services\\ImageService.cs",
               "RelativeDocumentMoniker": "server\\Services\\ImageService.cs",
@@ -761,7 +773,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 34,
+              "DocumentIndex": 35,
               "Title": "BrandRepository.cs",
               "DocumentMoniker": "F:\\Projects\\E-Commerce Website\\server\\Repository\\BrandRepository.cs",
               "RelativeDocumentMoniker": "server\\Repository\\BrandRepository.cs",
@@ -773,7 +785,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 37,
+              "DocumentIndex": 38,
               "Title": "IBrandRepository.cs",
               "DocumentMoniker": "F:\\Projects\\E-Commerce Website\\server\\Interface\\Repository\\IBrandRepository.cs",
               "RelativeDocumentMoniker": "server\\Interface\\Repository\\IBrandRepository.cs",
@@ -785,7 +797,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 38,
+              "DocumentIndex": 39,
               "Title": "ICategoryRepository.cs",
               "DocumentMoniker": "F:\\Projects\\E-Commerce Website\\server\\Interface\\Repository\\ICategoryRepository.cs",
               "RelativeDocumentMoniker": "server\\Interface\\Repository\\ICategoryRepository.cs",
@@ -797,7 +809,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 58,
+              "DocumentIndex": 59,
               "Title": "20260306090004_image-mapping.cs",
               "DocumentMoniker": "F:\\Projects\\E-Commerce Website\\server\\Migrations\\20260306090004_image-mapping.cs",
               "RelativeDocumentMoniker": "server\\Migrations\\20260306090004_image-mapping.cs",
@@ -809,7 +821,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 39,
+              "DocumentIndex": 40,
               "Title": "ImageController.cs",
               "DocumentMoniker": "F:\\Projects\\E-Commerce Website\\server\\Controllers\\ImageController.cs",
               "RelativeDocumentMoniker": "server\\Controllers\\ImageController.cs",
@@ -821,7 +833,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 40,
+              "DocumentIndex": 41,
               "Title": "UserDto.cs",
               "DocumentMoniker": "F:\\Projects\\E-Commerce Website\\server\\Dto\\UserDto.cs",
               "RelativeDocumentMoniker": "server\\Dto\\UserDto.cs",
@@ -833,7 +845,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 51,
+              "DocumentIndex": 52,
               "Title": "20260305165045_added-refreshTokens.cs",
               "DocumentMoniker": "F:\\Projects\\E-Commerce Website\\server\\Migrations\\20260305165045_added-refreshTokens.cs",
               "RelativeDocumentMoniker": "server\\Migrations\\20260305165045_added-refreshTokens.cs",
@@ -845,7 +857,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 42,
+              "DocumentIndex": 43,
               "Title": "IJwtHelper.cs",
               "DocumentMoniker": "F:\\Projects\\E-Commerce Website\\server\\Helper\\IJwtHelper.cs",
               "RelativeDocumentMoniker": "server\\Helper\\IJwtHelper.cs",
@@ -857,7 +869,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 41,
+              "DocumentIndex": 42,
               "Title": "JwtHelper.cs",
               "DocumentMoniker": "F:\\Projects\\E-Commerce Website\\server\\Helper\\JwtHelper.cs",
               "RelativeDocumentMoniker": "server\\Helper\\JwtHelper.cs",
@@ -869,7 +881,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 43,
+              "DocumentIndex": 44,
               "Title": "RefreshTokenDto.cs",
               "DocumentMoniker": "F:\\Projects\\E-Commerce Website\\server\\Dto\\RefreshTokenDto.cs",
               "RelativeDocumentMoniker": "server\\Dto\\RefreshTokenDto.cs",
@@ -881,7 +893,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 44,
+              "DocumentIndex": 45,
               "Title": "LoginUserDto.cs",
               "DocumentMoniker": "F:\\Projects\\E-Commerce Website\\server\\Dto\\LoginUserDto.cs",
               "RelativeDocumentMoniker": "server\\Dto\\LoginUserDto.cs",
@@ -893,7 +905,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 45,
+              "DocumentIndex": 46,
               "Title": "UserRoles.cs",
               "DocumentMoniker": "F:\\Projects\\E-Commerce Website\\server\\Utils\\UserRoles.cs",
               "RelativeDocumentMoniker": "server\\Utils\\UserRoles.cs",
@@ -905,7 +917,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 52,
+              "DocumentIndex": 53,
               "Title": "20260305145609_added-roles.cs",
               "DocumentMoniker": "F:\\Projects\\E-Commerce Website\\server\\Migrations\\20260305145609_added-roles.cs",
               "RelativeDocumentMoniker": "server\\Migrations\\20260305145609_added-roles.cs",
@@ -917,7 +929,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 53,
+              "DocumentIndex": 54,
               "Title": "20260305141331_image-entity.cs",
               "DocumentMoniker": "F:\\Projects\\E-Commerce Website\\server\\Migrations\\20260305141331_image-entity.cs",
               "RelativeDocumentMoniker": "server\\Migrations\\20260305141331_image-entity.cs",
@@ -929,7 +941,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 46,
+              "DocumentIndex": 47,
               "Title": "appsettings.json",
               "DocumentMoniker": "F:\\Projects\\E-Commerce Website\\server\\appsettings.json",
               "RelativeDocumentMoniker": "server\\appsettings.json",
@@ -941,7 +953,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 47,
+              "DocumentIndex": 48,
               "Title": "20260305140509_image-entity.cs",
               "DocumentMoniker": "F:\\Projects\\E-Commerce Website\\server\\Migrations\\20260305140509_image-entity.cs",
               "RelativeDocumentMoniker": "server\\Migrations\\20260305140509_image-entity.cs",
@@ -953,7 +965,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 48,
+              "DocumentIndex": 49,
               "Title": "IGenericRepository.cs",
               "DocumentMoniker": "F:\\Projects\\E-Commerce Website\\server\\Interface\\Repository\\IGenericRepository.cs",
               "RelativeDocumentMoniker": "server\\Interface\\Repository\\IGenericRepository.cs",
@@ -965,7 +977,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 50,
+              "DocumentIndex": 51,
               "Title": "IImageRepository.cs",
               "DocumentMoniker": "F:\\Projects\\E-Commerce Website\\server\\Interface\\Repository\\IImageRepository.cs",
               "RelativeDocumentMoniker": "server\\Interface\\Repository\\IImageRepository.cs",
@@ -977,7 +989,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 49,
+              "DocumentIndex": 50,
               "Title": "ImageRepository.cs",
               "DocumentMoniker": "F:\\Projects\\E-Commerce Website\\server\\Repository\\ImageRepository.cs",
               "RelativeDocumentMoniker": "server\\Repository\\ImageRepository.cs",
@@ -989,7 +1001,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 54,
+              "DocumentIndex": 55,
               "Title": "20260305115117_InitialCreate.cs",
               "DocumentMoniker": "F:\\Projects\\E-Commerce Website\\server\\Migrations\\20260305115117_InitialCreate.cs",
               "RelativeDocumentMoniker": "server\\Migrations\\20260305115117_InitialCreate.cs",

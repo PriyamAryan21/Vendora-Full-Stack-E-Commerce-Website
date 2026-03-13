@@ -258,10 +258,9 @@ namespace server.Migrations
                         .HasColumnType("nvarchar(max)");
 
                     b.Property<string>("RefreshToken")
-                        .IsRequired()
                         .HasColumnType("nvarchar(max)");
 
-                    b.Property<DateTime>("RefreshTokenExpire")
+                    b.Property<DateTime?>("RefreshTokenExpire")
                         .HasColumnType("datetime2");
 
                     b.Property<string>("Role")
