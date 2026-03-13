@@ -3,6 +3,8 @@ import { RouterModule, Routes } from '@angular/router';
 import { HomeComponent } from './home/home.component';
 import { HomePageComponent } from './home-page/home-page.component';
 import { ProductsModule } from './products/products.module';
+import { WishlistComponent } from './wishlist/wishlist.component';
+import { LoginComponent } from './auth/login/login.component';
 
 const routes: Routes = [
   {
@@ -16,6 +18,14 @@ const routes: Routes = [
       {
         path:"products",
         loadChildren:()=>import("./products/products.module").then(m=>m.ProductsModule)
+      },
+      {
+        path:"wishlist",
+        component:WishlistComponent
+      },
+      {
+        path:"login",
+        component:LoginComponent
       }
     ]
   }

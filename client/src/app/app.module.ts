@@ -1,27 +1,27 @@
-import { NgModule } from '@angular/core';
+import { APP_INITIALIZER, NgModule } from '@angular/core';
 import { BrowserModule, provideClientHydration } from '@angular/platform-browser';
-
 import { AppRoutingModule } from './app-routing.module';
 import { AppComponent } from './app.component';
 import { HomeComponent } from './home/home.component';
 import { LayoutModule } from './layout/layout.module';
-import { provideAnimationsAsync } from '@angular/platform-browser/animations/async';
-import { HomePageComponent } from './home-page/home-page.component';
 import { BrowserAnimationsModule } from '@angular/platform-browser/animations';
 import { BASE_API, BASE_IMAGE_API } from './core/token/baseUrl.token';
 import { environment } from '../environments/environment';
 import { HTTP_INTERCEPTORS, HttpClientModule } from '@angular/common/http';
 import { apiInterceptor } from './core/interceptor/api.interceptor';
 import { StoreModule } from '@ngrx/store';
-import { store } from './redux/store';
+import { appEffects, store } from './redux/store';
 import { EffectsModule } from '@ngrx/effects';
-import { CatalogEffects } from './redux/catalog/catalog.effects';
-
+import { SharedModule } from './shared/shared.module';
+import { appInitializer } from './core/helper/app.initializer';
+import { AuthService } from './core/Services/auth.service';
+import { JwtModule } from '@auth0/angular-jwt'
+import { AuthInterceptor } from './core/interceptor/auth.interceptor';
 
 @NgModule({
   declarations: [
     AppComponent,
-    HomeComponent
+    HomeComponent,
   ],
   imports: [
     BrowserModule,
@@ -30,7 +30,15 @@ import { CatalogEffects } from './redux/catalog/catalog.effects';
     BrowserAnimationsModule,
     HttpClientModule,
     StoreModule.forRoot(store),
-    EffectsModule.forRoot([CatalogEffects])
+    EffectsModule.forRoot(appEffects),
+    SharedModule,
+    JwtModule.forRoot({
+      config:{
+        tokenGetter: ()=> localStorage.getItem('accesstoken'),
+        allowedDomains: ["example.com"],
+        disallowedRoutes: ["http://example.com/examplebadroute/"]
+      }
+    })
   ],
   providers: [
     {
@@ -42,8 +50,19 @@ import { CatalogEffects } from './redux/catalog/catalog.effects';
       useValue:environment.imageBaseApi
     },
     {
+      provide:APP_INITIALIZER,
+      useFactory:appInitializer,
+      multi:true,
+      deps:[AuthService]
+    },
+    {
       provide:HTTP_INTERCEPTORS,
       useClass:apiInterceptor,
+      multi:true
+    },
+    {
+      provide : HTTP_INTERCEPTORS,
+      useClass: AuthInterceptor,
       multi:true
     }
   ],

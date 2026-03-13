@@ -25,6 +25,7 @@ namespace server.Repository
             return await contex.WishLists
                 .Include(w => w.WishListItems)
                 .ThenInclude(wi => wi.Product)
+                .ThenInclude(p=> p.Thumbnail)
                 .FirstOrDefaultAsync(w => w.UserId == userId);
         }
     }
